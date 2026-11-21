@@ -69,13 +69,6 @@ export type CaseStudyContent = {
   links: readonly CaseStudyLink[];
 };
 
-export type ExperienceEntry = {
-  company: string;
-  role?: string;
-  dates?: string;
-  summary?: string;
-};
-
 export type FieldNote = {
   label: string;
   title: string;

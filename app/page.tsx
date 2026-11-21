@@ -9,7 +9,6 @@ import { SiteHeader } from "@/components/site-header";
 const elsewhere = [
   { href: "/projects/", label: "Projects", summary: "The system I am building now, with its open problems, plus earlier case studies and smaller tools." },
   { href: "/open-source/", label: "Open source", summary: "Fixes merged into darts, work in review for scikit-survival, and bugs reported upstream." },
-  { href: "/experience/", label: "Experience", summary: "Research, data platform, and risk work across three teams." },
   { href: "/notes/", label: "Notes", summary: "Field notes and the ladder behind the Catan bot." },
   { href: "/contact/", label: "Contact", summary: "Email me about a role, a library question, or a problem in something I built." },
 ];
@@ -42,7 +41,7 @@ export default function Home() {
             index="02"
             eyebrow="Elsewhere"
             title="The rest of the work, one page each."
-            note="What I am building now, fixes sent upstream, past roles, and how to reach me."
+            note="What I am building now, fixes sent upstream, and how to reach me."
           />
           <div className="secondary-layout">
             <p className="eyebrow">Pages</p>

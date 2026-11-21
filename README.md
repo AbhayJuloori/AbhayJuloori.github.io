@@ -8,4 +8,4 @@ npm run dev        # http://localhost:3000
 npm run build      # validates freight evidence, then exports to out/
 ```
 
-Project content lives in `lib/` (`projects.ts`, `case-studies.ts`, `experience.ts`, `working-on.ts`, `games.ts`). Every number on a case-study page traces to the source repository's README or results files.
+Project content lives in `lib/` (`projects.ts`, `case-studies.ts`, `working-on.ts`, `games.ts`). Every number on a case-study page traces to the source repository's README or results files.
