@@ -128,7 +128,7 @@ export const projects = [
     },
     results: [
       { value: "0.679", label: "Readmission risk AUC on held-out patients, Brier score 0.084" },
-      { value: "0.001–0.007", label: "Held-out Qini coefficient of the uplift ranking over random across six patient splits, CI above zero in five; observational, not causal" },
+      { value: "0.002–0.010", label: "Held-out Qini coefficient of the uplift ranking over random across six patient splits, CI above zero in five; observational, not causal" },
       { value: "73,136", label: "Encounters from the UCI Diabetes 130-US Hospitals dataset" },
       { value: "1.4 pts", label: "Largest auto-enroll rate gap across race groups in the fairness audit" },
     ],
