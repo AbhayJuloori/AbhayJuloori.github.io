@@ -19,8 +19,8 @@ function RetailStill() {
         <text x="58" y="84" fill="currentColor" fontSize="11">HISTORICAL DEMAND</text>
         <text x="438" y="84" fill="currentColor" fontSize="11">FORECAST</text>
         <rect className="retail-reorder" x="470" y="300" width="150" height="58" />
-        <text x="488" y="324" fill="#fff" fontSize="9">REORDER SIGNAL</text>
-        <text x="488" y="344" fill="#fff" fontSize="14">+ 186 units</text>
+        <text x="488" y="324" fill="#fff" fontSize="9">BACKTEST WRMSSE · NAÏVE 1.109</text>
+        <text x="488" y="344" fill="#fff" fontSize="14">0.829</text>
       </svg>
     </div>
   );
@@ -29,7 +29,7 @@ function RetailStill() {
 function LoanStill() {
   return (
     <div className="project-preview preview-still preview-still--loan" role="img" aria-label="A borrower profile is represented by a survival curve that changes across a selected time horizon">
-      <div className="preview-topline"><span>Borrower survival</span><span>36 month horizon</span></div>
+      <div className="preview-topline"><span>Borrower survival</span><span>36-month horizon</span></div>
       <svg viewBox="0 0 720 440" aria-hidden="true">
         <line x1="80" y1="82" x2="80" y2="350" stroke="#b8b8b1" />
         <line x1="80" y1="350" x2="660" y2="350" stroke="#b8b8b1" />
@@ -40,8 +40,8 @@ function LoanStill() {
         <text x="570" y="374" fill="currentColor" fontSize="10">TIME →</text>
         <text x="495" y="258" fill="currentColor" fontSize="10">SELECTED HORIZON</text>
         <rect x="480" y="96" width="164" height="74" fill="#fff" stroke="#b8b8b1" />
-        <text x="497" y="120" fill="currentColor" fontSize="9">RISK PERCENTILE</text>
-        <text x="497" y="151" fill="currentColor" fontSize="24">78th</text>
+        <text x="497" y="120" fill="currentColor" fontSize="9">RSF C-INDEX</text>
+        <text x="497" y="151" fill="currentColor" fontSize="24">0.651</text>
       </svg>
     </div>
   );
@@ -91,14 +91,13 @@ function SignatureStill() {
         <path className="signature-path" d="M60 360C110 300 150 380 205 330S290 290 330 345S370 392 400 360" />
         <circle cx="400" cy="360" r="6" fill="var(--signature-amber)" />
         <rect x="452" y="96" width="210" height="270" fill="#fff" stroke="#c9c4b8" />
-        <text x="472" y="124" fill="currentColor" fontSize="9">SESSION RISK</text>
-        <text x="472" y="172" fontSize="40" className="signature-risk">91</text>
+        <text x="472" y="124" fill="currentColor" fontSize="9">MOUSE AUC · PER USER</text>
+        <text x="472" y="172" fontSize="40" className="signature-risk">0.94</text>
         <rect x="472" y="188" width="170" height="6" fill="#e4e0d6" />
-        <rect x="472" y="188" width="155" height="6" className="signature-risk" />
-        <text x="472" y="230" fill="currentColor" fontSize="9">› MOVEMENT UNLIKE THIS USER</text>
-        <text x="472" y="258" fill="currentColor" fontSize="9">› PATH CURVATURE HIGHER</text>
-        <text x="472" y="286" fill="currentColor" fontSize="9">› EMULATOR (SYNTHETIC)</text>
-        <text x="472" y="340" fill="currentColor" fontSize="9">TOP SHAP REASONS</text>
+        <rect x="472" y="188" width="160" height="6" className="signature-risk" />
+        <text x="472" y="230" fill="currentColor" fontSize="9">› 816 LABELED SESSIONS</text>
+        <text x="472" y="258" fill="currentColor" fontSize="9">› KEYSTROKE EER 0.086</text>
+        <text x="472" y="286" fill="currentColor" fontSize="9">› DRIFT FALSE FLAGS 0.5%</text>
       </svg>
     </div>
   );

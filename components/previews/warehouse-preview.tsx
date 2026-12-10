@@ -41,7 +41,7 @@ export function WarehousePreview() {
       <div className="warehouse-preview__kpis" aria-hidden="true">
         <div><span>Crew</span><strong>8 + 4 → 6 + 3</strong></div>
         <div><span>p95 cycle</span><strong>91 / 120 min</strong></div>
-        <div className="warehouse-preview__kpi--win"><span>Labor</span><strong>−22%</strong></div>
+        <div className="warehouse-preview__kpi--win"><span>Labor cost</span><strong>−22%</strong></div>
       </div>
     </div>
   );

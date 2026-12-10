@@ -138,7 +138,7 @@ export const maintained = {
   repo: "AbhayJuloori/catanator",
   url: "https://github.com/AbhayJuloori/catanator",
   summary:
-    "A two-player Catan bot: a Rust engine checked move by move against the reference, a whole-turn planner, and a self-play-tuned evaluation. The open problems are written up as issues for anyone who wants to take one on.",
+    "A two-player Catan bot: a Rust engine checked move by move against the reference, a whole-turn planner, and a self-play-tuned evaluation.",
   problems: [
     { number: 1, title: "A value function that beats the tuned linear evaluation", url: "https://github.com/AbhayJuloori/catanator/issues/1" },
     { number: 2, title: "Opponent lookahead makes the bot weaker", url: "https://github.com/AbhayJuloori/catanator/issues/2" },

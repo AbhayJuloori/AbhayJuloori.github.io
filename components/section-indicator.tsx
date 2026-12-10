@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 const sections = [
   ["introduction", "Introduction"],
   ["work", "Selected work"],
-  ["elsewhere", "Elsewhere"],
+  ["profile", "Profile"],
   ["contact", "Contact"],
 ] as const;
 
@@ -21,7 +21,7 @@ export function SectionIndicator() {
         const match = sections.find(([id]) => id === visible?.target.id);
         if (match) setActive(match[1]);
       },
-      { rootMargin: "-20% 0px -60% 0px", threshold: [0.05, 0.25, 0.5] },
+      { rootMargin: "-20% 0px -60% 0px", threshold: 0 },
     );
 
     const elements = sections

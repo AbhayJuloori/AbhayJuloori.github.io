@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { CaseStudyNav } from "@/components/case-study-nav";
+import { NextProject } from "@/components/next-project";
 import { ProjectPreview } from "@/components/project-preview";
 import { SiteHeader } from "@/components/site-header";
 import type { CaseStudyContent, CaseStudySectionId, ProjectSummary } from "@/lib/types";
@@ -28,14 +30,15 @@ export function CaseStudyPage({ project, study }: { project: ProjectSummary; stu
         </header>
 
         <div className="project-entry-page__media" style={{ viewTransitionName: `project-${project.slug}` }}>
-          <ProjectPreview preview={project.preview} />
+          {project.preview ? <ProjectPreview preview={project.preview} /> : null}
         </div>
 
         <section className="case-study__intro" aria-label="Overview">
-          <p className="eyebrow">The decision</p>
+          <p className="eyebrow">Question</p>
           <div>
             <p className="case-study__question">{study.question}</p>
             <p className="case-study__lede">{study.lede}</p>
+            <p className="case-study__built"><span className="eyebrow">What I built</span>{project.contribution}</p>
             <ul className="project-entry-page__tags" aria-label="Methods and disciplines">
               {project.technologies.map((technology) => <li key={technology}>{technology}</li>)}
             </ul>
@@ -61,14 +64,7 @@ export function CaseStudyPage({ project, study }: { project: ProjectSummary; stu
           <p>{study.statsNote}</p>
         </section>
 
-        <nav className="case-study__nav" aria-label="Case study sections">
-          {study.sections.map((section, index) => (
-            <a key={section.id} href={`#${section.id}`}>
-              <span>{String(index + 1).padStart(2, "0")}</span>
-              {sectionLabels[section.id]}
-            </a>
-          ))}
-        </nav>
+        <CaseStudyNav items={study.sections.map((section) => ({ id: section.id, label: sectionLabels[section.id] }))} />
 
         <div className="case-study__body">
           {study.sections.map((section, index) => (
@@ -83,9 +79,9 @@ export function CaseStudyPage({ project, study }: { project: ProjectSummary; stu
         </div>
 
         <footer className="case-study__footer">
-          <p>{project.contribution}</p>
           <Link href="/#work">← All selected work</Link>
         </footer>
+        <NextProject slug={project.slug} />
       </main>
     </>
   );

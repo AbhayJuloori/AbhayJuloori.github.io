@@ -2,16 +2,22 @@
 @import "../styles/pages.css";
 @import "../styles/previews.css";
 @import "../styles/case-study.css";
+@import "../styles/signal.css";
 
 :root {
-  --canvas: #f2f4f1;
-  --surface: #fafbf8;
-  --ink: #151918;
-  --ink-soft: #303735;
-  --muted: #68706d;
-  --line: #cbd1cd;
-  --line-dark: #aeb6b1;
-  --focus: #215dff;
+  --canvas: #0e1217;
+  --surface: #151a21;
+  --ink: #e8e3d5;
+  --ink-soft: #c3c0b6;
+  --muted: #a1aab6;
+  --line: #232a33;
+  --line-dark: #37414c;
+  --focus: #e8c547;
+  --signal: #e8c547;
+  --signal-soft: #8a7a3a;
+  --trace: #7393b5;
+  --hand: var(--font-caveat), "Bradley Hand", cursive;
+  --grid: #7393b5;
   --wiki-paper: #f6f5f0;
   --wiki-ink: #202122;
   --wiki-blue: #3366cc;
@@ -64,7 +70,6 @@ body {
   min-width: 320px;
   margin: 0;
   overflow-x: hidden;
-  background: var(--canvas);
   color: var(--ink);
   font-family: var(--sans);
   font-size: 16px;

@@ -1,11 +1,20 @@
 import type { Metadata } from "next";
-import { IBM_Plex_Mono, Instrument_Sans } from "next/font/google";
+import { IBM_Plex_Mono, Caveat, Instrument_Sans } from "next/font/google";
+import { AmbientBackdrop } from "@/components/ambient-backdrop";
+import { MotionLayer } from "@/components/motion-layer";
 import "./globals.css";
 import "../styles/freight-workbench.css";
 
 const instrumentSans = Instrument_Sans({
   subsets: ["latin"],
   variable: "--font-instrument-sans",
+  display: "swap",
+});
+
+const caveat = Caveat({
+  subsets: ["latin"],
+  weight: ["500", "600"],
+  variable: "--font-caveat",
   display: "swap",
 });
 
@@ -41,14 +50,26 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html
       lang="en"
-      className={`${instrumentSans.variable} ${ibmPlexMono.variable}`}
+      className={`${instrumentSans.variable} ${caveat.variable} ${ibmPlexMono.variable}`}
       data-scroll-behavior="smooth"
+      suppressHydrationWarning
     >
+      <head>
+        {/* Arms scroll reveals before first paint; without JS or with reduced motion everything stays visible. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "if(!matchMedia('(prefers-reduced-motion: reduce)').matches){var d=document.documentElement;d.classList.add('motion');setTimeout(function(){if(!d.dataset.hydrated)d.classList.remove('motion')},4000)}",
+          }}
+        />
+      </head>
       <body>
+        <AmbientBackdrop />
         <a className="skip-link" href="#main-content">
           Skip to content
         </a>
         {children}
+        <MotionLayer />
       </body>
     </html>
   );

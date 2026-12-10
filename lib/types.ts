@@ -6,11 +6,17 @@ export type ProjectSlug =
   | "retail-demand-intelligence"
   | "loansurv"
   | "caretarget"
-  | "keystroke-mouse-anomaly";
+  | "keystroke-mouse-anomaly"
+  | "glp1-evidence-agent"
+  | "credit-recourse-engine"
+  | "stats-reasoning-eval"
+  | "glp1-partd-lakehouse"
+  | "store-task-agent"
+  | "controlled-document-retrieval";
 
-export type ProjectPalette = "wiki" | "warehouse" | "fraud" | "freight" | "retail" | "loan" | "care" | "signature";
+export type PreviewKey = "wiki" | "warehouse" | "fraud" | "freight" | "retail" | "loan" | "care" | "signature";
+export type ProjectPalette = PreviewKey | "agent" | "credit" | "evalset" | "lakehouse" | "tasks" | "docs";
 export type ProjectTier = "flagship" | "other";
-export type PreviewKey = ProjectPalette;
 
 export type CaseStudySectionId =
   | "question"
@@ -29,10 +35,19 @@ export type ProjectSummary = {
   status: string;
   repositoryUrl: string;
   demoUrl?: string;
-  preview: PreviewKey;
+  /** Illustrated preview; pages without one open on their headline result instead. */
+  preview?: PreviewKey;
   palette: ProjectPalette;
   contribution: string;
   technologies: readonly string[];
+  /** Headline results, each traceable to the project's repository README. */
+  results?: readonly { value: string; label: string }[];
+  /** Optional evidence block on the project page: a short note and a screenshot from /public. */
+  evidence?: {
+    heading: string;
+    body: string;
+    image: { src: string; alt: string; width: number; height: number; caption: string };
+  };
 };
 
 export type SecondaryProject = {

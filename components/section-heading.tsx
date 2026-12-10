@@ -8,7 +8,7 @@ export function SectionHeading({
   index: string;
   eyebrow: string;
   title: string;
-  note: string;
+  note?: string;
   id: string;
 }) {
   return (
@@ -18,7 +18,7 @@ export function SectionHeading({
         <p className="eyebrow">{eyebrow}</p>
         <h2 id={id}>{title}</h2>
       </div>
-      <p className="section-heading__note">{note}</p>
+      {note ? <p className="section-heading__note">{note}</p> : null}
     </header>
   );
 }

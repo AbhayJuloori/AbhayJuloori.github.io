@@ -45,7 +45,7 @@ export function MobileMenu() {
         onClose={() => setOpen(false)}
       >
         <div className="mobile-menu-dialog__top">
-          <span>Navigate</span>
+          <span>Menu</span>
           <button type="button" onClick={closeMenu}>Close</button>
         </div>
         <nav aria-label="Mobile navigation">
