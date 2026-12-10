@@ -208,17 +208,19 @@
   text-transform: uppercase;
 }
 
-.case-study__nav {
+.case-study__navbar {
   position: sticky;
   top: 68px;
   z-index: 10;
-  display: flex;
-  gap: 1.6rem;
   margin-top: 4.5rem;
-  padding: 0.9rem 0;
-  overflow-x: auto;
   border-bottom: 1px solid var(--line);
   background: var(--canvas);
+}
+.case-study__nav {
+  display: flex;
+  gap: 1.6rem;
+  padding: 0.9rem 0;
+  overflow-x: auto;
   scrollbar-width: none;
 }
 
@@ -316,7 +318,7 @@
     grid-column: auto;
   }
 
-  .case-study__nav {
+  .case-study__navbar {
     top: 62px;
   }
 }
@@ -334,5 +336,287 @@
 
   .case-study__stats dl > div + div {
     border-top: 1px solid var(--line);
+  }
+}
+
+/* Per-project accent, lifted from each preview's palette and lightened to read on the dark canvas. */
+.case-study,
+.project-entry-page,
+.next-project {
+  --case-accent: var(--signal, #e8c547);
+}
+.case-study--wiki, .project-entry-page--wiki, .next-project--wiki { --case-accent: #7d9ff0; }
+.case-study--warehouse, .project-entry-page--warehouse, .next-project--warehouse { --case-accent: #e5944a; }
+.case-study--fraud, .project-entry-page--fraud, .next-project--fraud { --case-accent: #5fc6b8; }
+.case-study--signature, .project-entry-page--signature, .next-project--signature { --case-accent: #e2a447; }
+.case-study--freight, .project-entry-page--freight, .next-project--freight { --case-accent: #ee7a58; }
+.case-study--retail, .project-entry-page--retail, .next-project--retail { --case-accent: #86a8ec; }
+.case-study--loan, .project-entry-page--loan, .next-project--loan { --case-accent: #e5b92f; }
+.case-study--care, .project-entry-page--care, .next-project--care { --case-accent: #55b8b2; }
+
+.case-study__header > .eyebrow,
+.project-entry-page__header > .eyebrow,
+.case-study__body article > .eyebrow,
+.case-study__intro > .eyebrow,
+.project-entry-page__body > .eyebrow {
+  color: var(--case-accent);
+}
+.case-study__stats dl {
+  border-top-color: var(--case-accent);
+}
+.case-study__media-accent,
+.case-study .project-entry-page__media,
+.project-entry-page .project-entry-page__media {
+  border-top: 2px solid var(--case-accent);
+}
+.project-entry-page__links a:hover,
+.project-entry-page__links a:focus-visible {
+  border-bottom-color: var(--case-accent);
+  color: var(--case-accent);
+}
+
+/* Section nav: the section being read is marked, and a rule fills as the reader moves through. */
+.case-study__nav a {
+  transition: color 160ms ease;
+}
+.case-study__nav a[aria-current] {
+  color: var(--ink);
+}
+.case-study__nav a[aria-current] span {
+  color: var(--case-accent);
+}
+.case-study__progress {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: var(--case-accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  pointer-events: none;
+}
+.case-study__body article h2 {
+  text-wrap: balance;
+}
+.case-study__body article p:not(.eyebrow) {
+  text-wrap: pretty;
+}
+
+/* Long-form reading pages keep the backdrop quieter so the walkers never compete with body text. */
+body:has(.case-study, .project-entry-page, .freight-project-page) .ambient__stream {
+  opacity: 0.45;
+}
+body:has(.case-study, .project-entry-page, .freight-project-page) .ambient__lens {
+  opacity: 0.5;
+}
+
+.next-project {
+  position: relative;
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr) auto;
+  gap: 0.4rem 1.5rem;
+  align-items: baseline;
+  margin-top: clamp(4rem, 7vw, 6rem);
+  padding: 2rem 0 0;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+}
+.next-project .eyebrow {
+  grid-row: span 2;
+  color: var(--case-accent);
+}
+.next-project__title {
+  font-size: clamp(1.8rem, 4vw, 3.4rem);
+  font-weight: 540;
+  letter-spacing: -0.05em;
+  line-height: 1;
+}
+.next-project__premise {
+  grid-column: 2;
+  max-width: 60ch;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+.next-project__arrow {
+  grid-column: 3;
+  grid-row: 1;
+  color: var(--case-accent);
+  font-size: clamp(1.6rem, 3vw, 2.6rem);
+  transition: transform 220ms ease;
+}
+.next-project::before {
+  position: absolute;
+  top: -1px;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: var(--case-accent);
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 420ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.next-project:hover::before,
+.next-project:focus-visible::before {
+  transform: scaleX(1);
+}
+.next-project:hover .next-project__arrow,
+.next-project:focus-visible .next-project__arrow {
+  transform: translateX(0.4rem);
+}
+@media (max-width: 760px) {
+  .next-project {
+    grid-template-columns: 1fr auto;
+  }
+  .next-project .eyebrow {
+    grid-row: auto;
+    grid-column: 1 / -1;
+  }
+  .next-project__premise {
+    grid-column: 1 / -1;
+  }
+  .next-project__arrow {
+    grid-column: 2;
+    grid-row: 2;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .next-project::before,
+  .next-project__arrow,
+  .case-study__nav a {
+    transition: none;
+  }
+}
+.freight-project-page__next {
+  padding-bottom: clamp(4rem, 8vw, 7rem);
+}
+
+/* The freight page sits on a light ground, so its closing link uses light-surface ink. */
+.freight-project-page .next-project {
+  --case-accent: #8a5410;
+  border-top-color: #c9cdc6;
+  color: #1a201e;
+}
+.freight-project-page .next-project__premise {
+  color: #58615e;
+}
+
+.case-study__built {
+  max-width: 62ch;
+  margin: 1.4rem 0 0;
+  padding-left: 1rem;
+  border-left: 2px solid var(--case-accent);
+  color: var(--ink);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.case-study__built .eyebrow {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--case-accent);
+}
+.case-study .case-study__footer {
+  display: flex;
+}
+
+.project-entry-page__evidence {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 1.5rem;
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+.project-entry-page__evidence .eyebrow {
+  color: var(--case-accent);
+}
+.project-entry-page__evidence h2 {
+  max-width: 30ch;
+  margin: 0 0 1rem;
+  font-size: clamp(1.4rem, 2.4vw, 2rem);
+  font-weight: 560;
+  letter-spacing: -0.04em;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.project-entry-page__evidence p:not(.eyebrow) {
+  max-width: 66ch;
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 1.02rem;
+  line-height: 1.68;
+}
+.project-entry-page__evidence figure {
+  margin: 1.8rem 0 0;
+}
+.project-entry-page__evidence img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+}
+.project-entry-page__evidence figcaption {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.66rem;
+}
+@media (max-width: 760px) {
+  .project-entry-page__evidence {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Accents for projects without an illustrated preview. */
+.project-entry-page--agent, .next-project--agent { --case-accent: #a395f2; }
+.project-entry-page--credit, .next-project--credit { --case-accent: #6fc28a; }
+.project-entry-page--evalset, .next-project--evalset { --case-accent: #e88fb4; }
+.project-entry-page--lakehouse, .next-project--lakehouse { --case-accent: #62b6e8; }
+.project-entry-page--tasks, .next-project--tasks { --case-accent: #c9d46c; }
+.project-entry-page--docs, .next-project--docs { --case-accent: #d2b48c; }
+
+/* Pages without a preview open on their headline result. */
+.project-entry-page__lead {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 0.6rem 1.5rem;
+  align-items: end;
+  margin-top: 4rem;
+  padding: clamp(2rem, 5vw, 3.5rem) 0;
+  border-top: 2px solid var(--case-accent);
+  border-bottom: 1px solid var(--line);
+}
+.project-entry-page__lead .eyebrow {
+  grid-row: span 2;
+  align-self: start;
+  color: var(--case-accent);
+}
+.project-entry-page__lead strong {
+  color: var(--case-accent);
+  font-size: clamp(4rem, 12vw, 10rem);
+  font-weight: 540;
+  letter-spacing: -0.06em;
+  line-height: 0.85;
+}
+.project-entry-page__lead p:not(.eyebrow) {
+  grid-column: 2;
+  max-width: 52ch;
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  line-height: 1.5;
+}
+@media (max-width: 760px) {
+  .project-entry-page__lead {
+    grid-template-columns: 1fr;
+  }
+  .project-entry-page__lead .eyebrow {
+    grid-row: auto;
+  }
+  .project-entry-page__lead p:not(.eyebrow) {
+    grid-column: 1;
   }
 }

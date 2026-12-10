@@ -151,12 +151,12 @@
 
 .oss-status--merged {
   border-color: var(--warehouse-green);
-  color: var(--warehouse-green);
+  color: #6cc596;
 }
 
 .oss-status--in-review {
   border-color: var(--warehouse-orange);
-  color: #9a5413;
+  color: #e6a65d;
 }
 
 .oss-status--fixed {

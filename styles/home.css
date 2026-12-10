@@ -686,7 +686,7 @@
 }
 
 .contact-footer {
-  padding: clamp(6rem, 10vw, 10rem) 0 2rem;
+  padding: clamp(4rem, 7vw, 6.5rem) 0 2rem;
   background: var(--ink);
   color: var(--surface);
 }
@@ -698,30 +698,14 @@
 }
 
 .contact-footer h2 {
-  max-width: 16ch;
   margin: 0;
-  font-size: clamp(2.8rem, 6vw, 7rem);
-  font-weight: 520;
-  letter-spacing: -0.065em;
-  line-height: 0.92;
-}
-
-.contact-footer__email {
-  display: inline-flex;
-  gap: 1rem;
-  margin-top: 2.5rem;
-  color: var(--surface);
-  font-family: var(--mono);
-  font-size: clamp(0.84rem, 1.3vw, 1.05rem);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.4rem;
 }
 
 .contact-footer__base {
   display: flex;
   gap: 1.25rem;
   align-items: center;
-  margin-top: 7rem;
+  margin-top: 4.5rem;
   padding-top: 1rem;
   border-top: 1px solid #3b4140;
   color: #aeb5b2;
@@ -918,4 +902,47 @@
   .contact-footer__base span:first-child {
     flex-basis: 100%;
   }
+}
+
+.project-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.project-filter__chip {
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--line-dark);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-soft);
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.project-filter__chip span {
+  margin-left: 0.3rem;
+  color: var(--muted);
+}
+
+.project-filter__chip:hover {
+  border-color: var(--ink);
+}
+
+.project-filter__chip[aria-pressed="true"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--surface);
+}
+
+.project-filter__chip[aria-pressed="true"] span {
+  color: var(--line);
+}
+
+.project-filter__chip:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
 }

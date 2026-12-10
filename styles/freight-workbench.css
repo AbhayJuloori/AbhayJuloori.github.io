@@ -300,3 +300,8 @@
 @media (prefers-reduced-motion: reduce) {
   .fw-route { animation: none !important; stroke-dasharray: none; }
 }
+
+.freight-case-study__figure { grid-column: 2; margin: 0.5rem 0; }
+.freight-case-study__figure img { display: block; width: 100%; height: auto; border: 1px solid #aeb7b2; }
+.freight-case-study__figure figcaption { margin-top: 0.5rem; color: #58615e; font: .66rem var(--mono); }
+@media (max-width: 760px) { .freight-case-study__figure { grid-column: 1; } }

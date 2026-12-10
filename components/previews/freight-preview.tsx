@@ -40,9 +40,9 @@ export function FreightPreview({ active }: { active: boolean }) {
         <text className="freight-preview__label" x="590" y="80">NORTHEAST</text>
       </svg>
       <div className="freight-preview__kpis" aria-hidden="true">
-        <div className="freight-preview__kpi"><span>On-time</span><strong>94.1%</strong></div>
-        <div className="freight-preview__kpi freight-preview__kpi--alert"><span>Lane 04</span><strong>+2.8σ</strong></div>
-        <div className="freight-preview__kpi"><span>In transit</span><strong>1,284</strong></div>
+        <div className="freight-preview__kpi"><span>Review queue</span><strong>50</strong></div>
+        <div className="freight-preview__kpi freight-preview__kpi--alert"><span>Flagged</span><strong>Lane 04</strong></div>
+        <div className="freight-preview__kpi"><span>Lane-mode rows</span><strong>1,105</strong></div>
       </div>
     </div>
   );
