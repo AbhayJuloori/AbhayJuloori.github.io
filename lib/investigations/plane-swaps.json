@@ -1,0 +1,5389 @@
+{
+ "airlines": [
+  {
+   "name": "Alaska",
+   "late": {
+    "flights": 2248,
+    "filed": 0.8536,
+    "minutes": {
+     "airline": 0.1919,
+     "lateAircraft": 0.7007,
+     "airSystem": 0.083,
+     "weather": 0.0239
+    }
+   },
+   "swapped": {
+    "flights": 825,
+    "filed": 0.6048,
+    "minutes": {
+     "airline": 0.5616,
+     "lateAircraft": 0.3362,
+     "airSystem": 0.0785,
+     "weather": 0.0225
+    }
+   },
+   "onTime": {
+    "flights": 1230,
+    "filed": 0.0146,
+    "minutes": {
+     "airline": 0.5952,
+     "lateAircraft": 0.0086,
+     "airSystem": 0.3323,
+     "weather": 0.0626
+    }
+   },
+   "history": [
+    {
+     "month": "2003-07",
+     "t": 2003.5,
+     "swaps": 85,
+     "filed": 0.188
+    },
+    {
+     "month": "2004-01",
+     "t": 2004.0,
+     "swaps": 75,
+     "filed": 0.307
+    },
+    {
+     "month": "2004-07",
+     "t": 2004.5,
+     "swaps": 76,
+     "filed": 0.197
+    },
+    {
+     "month": "2005-01",
+     "t": 2005.0,
+     "swaps": 84,
+     "filed": 0.214
+    },
+    {
+     "month": "2005-07",
+     "t": 2005.5,
+     "swaps": 68,
+     "filed": 0.265
+    },
+    {
+     "month": "2006-01",
+     "t": 2006.0,
+     "swaps": 47,
+     "filed": 0.191
+    },
+    {
+     "month": "2006-07",
+     "t": 2006.5,
+     "swaps": 92,
+     "filed": 0.315
+    },
+    {
+     "month": "2007-01",
+     "t": 2007.0,
+     "swaps": 73,
+     "filed": 0.233
+    },
+    {
+     "month": "2007-07",
+     "t": 2007.5,
+     "swaps": 62,
+     "filed": 0.419
+    },
+    {
+     "month": "2008-01",
+     "t": 2008.0,
+     "swaps": 45,
+     "filed": 0.422
+    },
+    {
+     "month": "2008-07",
+     "t": 2008.5,
+     "swaps": 42,
+     "filed": 0.381
+    },
+    {
+     "month": "2009-01",
+     "t": 2009.0,
+     "swaps": 42,
+     "filed": 0.286
+    },
+    {
+     "month": "2010-01",
+     "t": 2010.0,
+     "swaps": 31,
+     "filed": 0.323
+    },
+    {
+     "month": "2010-07",
+     "t": 2010.5,
+     "swaps": 37,
+     "filed": 0.378
+    },
+    {
+     "month": "2011-01",
+     "t": 2011.0,
+     "swaps": 30,
+     "filed": 0.167
+    },
+    {
+     "month": "2011-07",
+     "t": 2011.5,
+     "swaps": 60,
+     "filed": 0.5
+    },
+    {
+     "month": "2012-01",
+     "t": 2012.0,
+     "swaps": 35,
+     "filed": 0.457
+    },
+    {
+     "month": "2012-03",
+     "t": 2012.167,
+     "swaps": 46,
+     "filed": 0.5
+    },
+    {
+     "month": "2012-04",
+     "t": 2012.25,
+     "swaps": 35,
+     "filed": 0.486
+    },
+    {
+     "month": "2012-06",
+     "t": 2012.417,
+     "swaps": 44,
+     "filed": 0.477
+    },
+    {
+     "month": "2012-07",
+     "t": 2012.5,
+     "swaps": 58,
+     "filed": 0.276
+    },
+    {
+     "month": "2012-08",
+     "t": 2012.583,
+     "swaps": 46,
+     "filed": 0.435
+    },
+    {
+     "month": "2012-10",
+     "t": 2012.75,
+     "swaps": 35,
+     "filed": 0.4
+    },
+    {
+     "month": "2012-11",
+     "t": 2012.833,
+     "swaps": 48,
+     "filed": 0.521
+    },
+    {
+     "month": "2012-12",
+     "t": 2012.917,
+     "swaps": 38,
+     "filed": 0.553
+    },
+    {
+     "month": "2013-07",
+     "t": 2013.5,
+     "swaps": 43,
+     "filed": 0.419
+    },
+    {
+     "month": "2014-07",
+     "t": 2014.5,
+     "swaps": 49,
+     "filed": 0.51
+    },
+    {
+     "month": "2015-01",
+     "t": 2015.0,
+     "swaps": 54,
+     "filed": 0.407
+    },
+    {
+     "month": "2015-07",
+     "t": 2015.5,
+     "swaps": 48,
+     "filed": 0.333
+    },
+    {
+     "month": "2016-01",
+     "t": 2016.0,
+     "swaps": 37,
+     "filed": 0.351
+    },
+    {
+     "month": "2017-01",
+     "t": 2017.0,
+     "swaps": 58,
+     "filed": 0.328
+    },
+    {
+     "month": "2017-07",
+     "t": 2017.5,
+     "swaps": 45,
+     "filed": 0.356
+    },
+    {
+     "month": "2018-01",
+     "t": 2018.0,
+     "swaps": 40,
+     "filed": 0.45
+    },
+    {
+     "month": "2018-07",
+     "t": 2018.5,
+     "swaps": 78,
+     "filed": 0.41
+    },
+    {
+     "month": "2019-01",
+     "t": 2019.0,
+     "swaps": 44,
+     "filed": 0.477
+    },
+    {
+     "month": "2019-07",
+     "t": 2019.5,
+     "swaps": 125,
+     "filed": 0.656
+    },
+    {
+     "month": "2020-01",
+     "t": 2020.0,
+     "swaps": 109,
+     "filed": 0.55
+    },
+    {
+     "month": "2021-07",
+     "t": 2021.5,
+     "swaps": 72,
+     "filed": 0.653
+    },
+    {
+     "month": "2022-01",
+     "t": 2022.0,
+     "swaps": 49,
+     "filed": 0.653
+    },
+    {
+     "month": "2022-07",
+     "t": 2022.5,
+     "swaps": 69,
+     "filed": 0.449
+    },
+    {
+     "month": "2023-01",
+     "t": 2023.0,
+     "swaps": 68,
+     "filed": 0.574
+    },
+    {
+     "month": "2023-07",
+     "t": 2023.5,
+     "swaps": 139,
+     "filed": 0.676
+    },
+    {
+     "month": "2024-01",
+     "t": 2024.0,
+     "swaps": 230,
+     "filed": 0.691
+    },
+    {
+     "month": "2024-07",
+     "t": 2024.5,
+     "swaps": 157,
+     "filed": 0.745
+    },
+    {
+     "month": "2024-10",
+     "t": 2024.75,
+     "swaps": 82,
+     "filed": 0.585
+    },
+    {
+     "month": "2024-11",
+     "t": 2024.833,
+     "swaps": 74,
+     "filed": 0.608
+    },
+    {
+     "month": "2024-12",
+     "t": 2024.917,
+     "swaps": 62,
+     "filed": 0.742
+    },
+    {
+     "month": "2025-01",
+     "t": 2025.0,
+     "swaps": 61,
+     "filed": 0.623
+    },
+    {
+     "month": "2025-04",
+     "t": 2025.25,
+     "swaps": 82,
+     "filed": 0.707
+    },
+    {
+     "month": "2025-07",
+     "t": 2025.5,
+     "swaps": 179,
+     "filed": 0.743
+    },
+    {
+     "month": "2025-10",
+     "t": 2025.75,
+     "swaps": 94,
+     "filed": 0.553
+    },
+    {
+     "month": "2026-01",
+     "t": 2026.0,
+     "swaps": 105,
+     "filed": 0.514
+    },
+    {
+     "month": "2026-04",
+     "t": 2026.25,
+     "swaps": 59,
+     "filed": 0.458
+    },
+    {
+     "month": "2026-07",
+     "t": 2026.5,
+     "swaps": 185,
+     "filed": 0.568
+    }
+   ],
+   "examples": [
+    {
+     "date": "2024-07-05",
+     "tail": "N215AK",
+     "inbound": "739 PHX-SEA",
+     "dueIn": "18:50",
+     "arrivalDelay": -3,
+     "outbound": "472 SEA-STL",
+     "dueOut": "18:10",
+     "departureDelay": 89,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 76,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-01-24",
+     "tail": "N468AS",
+     "inbound": "108 ANC-SEA",
+     "dueIn": "15:47",
+     "arrivalDelay": -23,
+     "outbound": "1094 SEA-SMF",
+     "dueOut": "15:45",
+     "departureDelay": 35,
+     "minutes": {
+      "lateAircraft": 35,
+      "airline": 0,
+      "airSystem": 1,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-04-19",
+     "tail": "N589AS",
+     "inbound": "840 LIH-SEA",
+     "dueIn": "21:26",
+     "arrivalDelay": -20,
+     "outbound": "394 SEA-MCO",
+     "dueOut": "21:15",
+     "departureDelay": 37,
+     "minutes": {
+      "lateAircraft": 37,
+      "airline": 0,
+      "airSystem": 50,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-04-13",
+     "tail": "N462AS",
+     "inbound": "379 BWI-SEA",
+     "dueIn": "22:05",
+     "arrivalDelay": -4,
+     "outbound": "411 SEA-SFO",
+     "dueOut": "21:42",
+     "departureDelay": 92,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 72,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-07-04",
+     "tail": "N462AS",
+     "inbound": "275 FAI-SEA",
+     "dueIn": "12:48",
+     "arrivalDelay": -24,
+     "outbound": "429 SEA-ORD",
+     "dueOut": "10:29",
+     "departureDelay": 433,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 426,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-07-26",
+     "tail": "N596AS",
+     "inbound": "510 MSP-SEA",
+     "dueIn": "18:52",
+     "arrivalDelay": -11,
+     "outbound": "284 SEA-FAI",
+     "dueOut": "17:56",
+     "departureDelay": 115,
+     "minutes": {
+      "lateAircraft": 89,
+      "airline": 0,
+      "airSystem": 0,
+      "weather": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "American",
+   "late": {
+    "flights": 22574,
+    "filed": 0.934,
+    "minutes": {
+     "airline": 0.2151,
+     "lateAircraft": 0.6492,
+     "airSystem": 0.0739,
+     "weather": 0.0607
+    }
+   },
+   "swapped": {
+    "flights": 13038,
+    "filed": 0.9959,
+    "minutes": {
+     "airline": 0.1748,
+     "lateAircraft": 0.7634,
+     "airSystem": 0.0455,
+     "weather": 0.0157
+    }
+   },
+   "onTime": {
+    "flights": 7576,
+    "filed": 0.0034,
+    "minutes": {
+     "airline": 0.6805,
+     "lateAircraft": 0.0096,
+     "airSystem": 0.2173,
+     "weather": 0.0869
+    }
+   },
+   "history": [
+    {
+     "month": "2003-07",
+     "t": 2003.5,
+     "swaps": 427,
+     "filed": 0.19
+    },
+    {
+     "month": "2004-01",
+     "t": 2004.0,
+     "swaps": 256,
+     "filed": 0.258
+    },
+    {
+     "month": "2004-07",
+     "t": 2004.5,
+     "swaps": 447,
+     "filed": 0.201
+    },
+    {
+     "month": "2005-01",
+     "t": 2005.0,
+     "swaps": 242,
+     "filed": 0.277
+    },
+    {
+     "month": "2005-07",
+     "t": 2005.5,
+     "swaps": 170,
+     "filed": 0.276
+    },
+    {
+     "month": "2006-01",
+     "t": 2006.0,
+     "swaps": 157,
+     "filed": 0.21
+    },
+    {
+     "month": "2006-07",
+     "t": 2006.5,
+     "swaps": 202,
+     "filed": 0.282
+    },
+    {
+     "month": "2007-01",
+     "t": 2007.0,
+     "swaps": 189,
+     "filed": 0.344
+    },
+    {
+     "month": "2007-07",
+     "t": 2007.5,
+     "swaps": 161,
+     "filed": 0.292
+    },
+    {
+     "month": "2008-01",
+     "t": 2008.0,
+     "swaps": 216,
+     "filed": 0.231
+    },
+    {
+     "month": "2008-07",
+     "t": 2008.5,
+     "swaps": 316,
+     "filed": 0.228
+    },
+    {
+     "month": "2009-01",
+     "t": 2009.0,
+     "swaps": 277,
+     "filed": 0.184
+    },
+    {
+     "month": "2009-07",
+     "t": 2009.5,
+     "swaps": 342,
+     "filed": 0.187
+    },
+    {
+     "month": "2010-01",
+     "t": 2010.0,
+     "swaps": 268,
+     "filed": 0.131
+    },
+    {
+     "month": "2010-07",
+     "t": 2010.5,
+     "swaps": 261,
+     "filed": 0.215
+    },
+    {
+     "month": "2011-01",
+     "t": 2011.0,
+     "swaps": 217,
+     "filed": 0.175
+    },
+    {
+     "month": "2011-07",
+     "t": 2011.5,
+     "swaps": 368,
+     "filed": 0.182
+    },
+    {
+     "month": "2012-01",
+     "t": 2012.0,
+     "swaps": 243,
+     "filed": 0.185
+    },
+    {
+     "month": "2012-02",
+     "t": 2012.083,
+     "swaps": 172,
+     "filed": 0.395
+    },
+    {
+     "month": "2012-03",
+     "t": 2012.167,
+     "swaps": 272,
+     "filed": 0.982
+    },
+    {
+     "month": "2012-04",
+     "t": 2012.25,
+     "swaps": 172,
+     "filed": 0.994
+    },
+    {
+     "month": "2012-05",
+     "t": 2012.333,
+     "swaps": 182,
+     "filed": 1.0
+    },
+    {
+     "month": "2012-06",
+     "t": 2012.417,
+     "swaps": 214,
+     "filed": 0.995
+    },
+    {
+     "month": "2012-07",
+     "t": 2012.5,
+     "swaps": 189,
+     "filed": 0.995
+    },
+    {
+     "month": "2012-08",
+     "t": 2012.583,
+     "swaps": 307,
+     "filed": 0.993
+    },
+    {
+     "month": "2012-09",
+     "t": 2012.667,
+     "swaps": 313,
+     "filed": 0.994
+    },
+    {
+     "month": "2012-10",
+     "t": 2012.75,
+     "swaps": 174,
+     "filed": 1.0
+    },
+    {
+     "month": "2012-11",
+     "t": 2012.833,
+     "swaps": 190,
+     "filed": 0.995
+    },
+    {
+     "month": "2012-12",
+     "t": 2012.917,
+     "swaps": 258,
+     "filed": 0.992
+    },
+    {
+     "month": "2013-01",
+     "t": 2013.0,
+     "swaps": 256,
+     "filed": 0.996
+    },
+    {
+     "month": "2013-07",
+     "t": 2013.5,
+     "swaps": 432,
+     "filed": 1.0
+    },
+    {
+     "month": "2014-01",
+     "t": 2014.0,
+     "swaps": 256,
+     "filed": 1.0
+    },
+    {
+     "month": "2014-07",
+     "t": 2014.5,
+     "swaps": 467,
+     "filed": 0.998
+    },
+    {
+     "month": "2015-01",
+     "t": 2015.0,
+     "swaps": 349,
+     "filed": 0.997
+    },
+    {
+     "month": "2015-07",
+     "t": 2015.5,
+     "swaps": 864,
+     "filed": 0.9
+    },
+    {
+     "month": "2016-01",
+     "t": 2016.0,
+     "swaps": 487,
+     "filed": 0.871
+    },
+    {
+     "month": "2016-07",
+     "t": 2016.5,
+     "swaps": 1075,
+     "filed": 0.911
+    },
+    {
+     "month": "2017-01",
+     "t": 2017.0,
+     "swaps": 399,
+     "filed": 0.995
+    },
+    {
+     "month": "2017-07",
+     "t": 2017.5,
+     "swaps": 851,
+     "filed": 0.998
+    },
+    {
+     "month": "2018-01",
+     "t": 2018.0,
+     "swaps": 385,
+     "filed": 0.997
+    },
+    {
+     "month": "2018-07",
+     "t": 2018.5,
+     "swaps": 1022,
+     "filed": 0.992
+    },
+    {
+     "month": "2019-01",
+     "t": 2019.0,
+     "swaps": 494,
+     "filed": 0.996
+    },
+    {
+     "month": "2019-07",
+     "t": 2019.5,
+     "swaps": 1242,
+     "filed": 0.998
+    },
+    {
+     "month": "2020-01",
+     "t": 2020.0,
+     "swaps": 602,
+     "filed": 0.993
+    },
+    {
+     "month": "2020-07",
+     "t": 2020.5,
+     "swaps": 146,
+     "filed": 0.993
+    },
+    {
+     "month": "2021-01",
+     "t": 2021.0,
+     "swaps": 74,
+     "filed": 0.986
+    },
+    {
+     "month": "2021-07",
+     "t": 2021.5,
+     "swaps": 993,
+     "filed": 0.998
+    },
+    {
+     "month": "2022-01",
+     "t": 2022.0,
+     "swaps": 451,
+     "filed": 0.989
+    },
+    {
+     "month": "2022-07",
+     "t": 2022.5,
+     "swaps": 1215,
+     "filed": 0.999
+    },
+    {
+     "month": "2023-01",
+     "t": 2023.0,
+     "swaps": 558,
+     "filed": 0.998
+    },
+    {
+     "month": "2023-07",
+     "t": 2023.5,
+     "swaps": 1542,
+     "filed": 0.999
+    },
+    {
+     "month": "2024-01",
+     "t": 2024.0,
+     "swaps": 1125,
+     "filed": 0.999
+    },
+    {
+     "month": "2024-07",
+     "t": 2024.5,
+     "swaps": 2188,
+     "filed": 1.0
+    },
+    {
+     "month": "2024-10",
+     "t": 2024.75,
+     "swaps": 1123,
+     "filed": 0.995
+    },
+    {
+     "month": "2024-11",
+     "t": 2024.833,
+     "swaps": 833,
+     "filed": 0.999
+    },
+    {
+     "month": "2024-12",
+     "t": 2024.917,
+     "swaps": 1078,
+     "filed": 0.994
+    },
+    {
+     "month": "2025-01",
+     "t": 2025.0,
+     "swaps": 707,
+     "filed": 0.996
+    },
+    {
+     "month": "2025-04",
+     "t": 2025.25,
+     "swaps": 1288,
+     "filed": 0.999
+    },
+    {
+     "month": "2025-07",
+     "t": 2025.5,
+     "swaps": 2144,
+     "filed": 0.999
+    },
+    {
+     "month": "2025-10",
+     "t": 2025.75,
+     "swaps": 1583,
+     "filed": 0.996
+    },
+    {
+     "month": "2026-01",
+     "t": 2026.0,
+     "swaps": 1187,
+     "filed": 0.994
+    },
+    {
+     "month": "2026-04",
+     "t": 2026.25,
+     "swaps": 1983,
+     "filed": 0.995
+    },
+    {
+     "month": "2026-07",
+     "t": 2026.5,
+     "swaps": 2979,
+     "filed": 0.994
+    }
+   ],
+   "examples": [
+    {
+     "date": "2024-07-11",
+     "tail": "N711UW",
+     "inbound": "2083 SBA-DFW",
+     "dueIn": "17:32",
+     "arrivalDelay": -14,
+     "outbound": "2061 DFW-CID",
+     "dueOut": "16:51",
+     "departureDelay": 71,
+     "minutes": {
+      "lateAircraft": 49,
+      "airline": 0,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2024-10-14",
+     "tail": "N994NN",
+     "inbound": "1031 MIA-CLT",
+     "dueIn": "19:43",
+     "arrivalDelay": -23,
+     "outbound": "2473 CLT-MEM",
+     "dueOut": "19:30",
+     "departureDelay": 42,
+     "minutes": {
+      "lateAircraft": 25,
+      "airline": 0,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-10-09",
+     "tail": "N837NN",
+     "inbound": "3035 PIT-CLT",
+     "dueIn": "15:19",
+     "arrivalDelay": -22,
+     "outbound": "2909 CLT-VPS",
+     "dueOut": "14:30",
+     "departureDelay": 86,
+     "minutes": {
+      "lateAircraft": 79,
+      "airline": 4,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-10-19",
+     "tail": "N578UW",
+     "inbound": "1429 FLL-DFW",
+     "dueIn": "13:57",
+     "arrivalDelay": -9,
+     "outbound": "1505 DFW-IND",
+     "dueOut": "13:56",
+     "departureDelay": 53,
+     "minutes": {
+      "lateAircraft": 47,
+      "airline": 6,
+      "airSystem": 9,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-01-15",
+     "tail": "N309PC",
+     "inbound": "2951 LGA-DFW",
+     "dueIn": "16:50",
+     "arrivalDelay": -50,
+     "outbound": "3006 DFW-ONT",
+     "dueOut": "16:00",
+     "departureDelay": 57,
+     "minutes": {
+      "lateAircraft": 46,
+      "airline": 2,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-07-12",
+     "tail": "N426AN",
+     "inbound": "422 DCA-MIA",
+     "dueIn": "11:17",
+     "arrivalDelay": -39,
+     "outbound": "2565 MIA-SFO",
+     "dueOut": "07:20",
+     "departureDelay": 307,
+     "minutes": {
+      "lateAircraft": 242,
+      "airline": 52,
+      "airSystem": 0,
+      "weather": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "Delta",
+   "late": {
+    "flights": 18219,
+    "filed": 0.8643,
+    "minutes": {
+     "airline": 0.2871,
+     "lateAircraft": 0.6032,
+     "airSystem": 0.0784,
+     "weather": 0.0311
+    }
+   },
+   "swapped": {
+    "flights": 4639,
+    "filed": 0.047,
+    "minutes": {
+     "airline": 0.85,
+     "lateAircraft": 0.031,
+     "airSystem": 0.0742,
+     "weather": 0.0443
+    }
+   },
+   "onTime": {
+    "flights": 8898,
+    "filed": 0.0006,
+    "minutes": {
+     "airline": 0.6521,
+     "lateAircraft": 0.0002,
+     "airSystem": 0.287,
+     "weather": 0.0583
+    }
+   },
+   "history": [
+    {
+     "month": "2003-07",
+     "t": 2003.5,
+     "swaps": 120,
+     "filed": 0.342
+    },
+    {
+     "month": "2004-01",
+     "t": 2004.0,
+     "swaps": 166,
+     "filed": 0.343
+    },
+    {
+     "month": "2004-07",
+     "t": 2004.5,
+     "swaps": 250,
+     "filed": 0.456
+    },
+    {
+     "month": "2005-01",
+     "t": 2005.0,
+     "swaps": 250,
+     "filed": 0.344
+    },
+    {
+     "month": "2005-07",
+     "t": 2005.5,
+     "swaps": 260,
+     "filed": 0.365
+    },
+    {
+     "month": "2006-01",
+     "t": 2006.0,
+     "swaps": 101,
+     "filed": 0.287
+    },
+    {
+     "month": "2006-07",
+     "t": 2006.5,
+     "swaps": 284,
+     "filed": 0.38
+    },
+    {
+     "month": "2007-01",
+     "t": 2007.0,
+     "swaps": 91,
+     "filed": 0.352
+    },
+    {
+     "month": "2007-07",
+     "t": 2007.5,
+     "swaps": 123,
+     "filed": 0.325
+    },
+    {
+     "month": "2008-01",
+     "t": 2008.0,
+     "swaps": 88,
+     "filed": 0.364
+    },
+    {
+     "month": "2008-07",
+     "t": 2008.5,
+     "swaps": 159,
+     "filed": 0.447
+    },
+    {
+     "month": "2009-01",
+     "t": 2009.0,
+     "swaps": 72,
+     "filed": 0.306
+    },
+    {
+     "month": "2009-07",
+     "t": 2009.5,
+     "swaps": 123,
+     "filed": 0.407
+    },
+    {
+     "month": "2010-01",
+     "t": 2010.0,
+     "swaps": 268,
+     "filed": 0.183
+    },
+    {
+     "month": "2010-07",
+     "t": 2010.5,
+     "swaps": 474,
+     "filed": 0.622
+    },
+    {
+     "month": "2011-01",
+     "t": 2011.0,
+     "swaps": 319,
+     "filed": 0.592
+    },
+    {
+     "month": "2011-07",
+     "t": 2011.5,
+     "swaps": 520,
+     "filed": 0.588
+    },
+    {
+     "month": "2012-01",
+     "t": 2012.0,
+     "swaps": 236,
+     "filed": 0.453
+    },
+    {
+     "month": "2012-02",
+     "t": 2012.083,
+     "swaps": 174,
+     "filed": 0.511
+    },
+    {
+     "month": "2012-03",
+     "t": 2012.167,
+     "swaps": 339,
+     "filed": 0.575
+    },
+    {
+     "month": "2012-04",
+     "t": 2012.25,
+     "swaps": 259,
+     "filed": 0.533
+    },
+    {
+     "month": "2012-05",
+     "t": 2012.333,
+     "swaps": 288,
+     "filed": 0.545
+    },
+    {
+     "month": "2012-06",
+     "t": 2012.417,
+     "swaps": 346,
+     "filed": 0.506
+    },
+    {
+     "month": "2012-07",
+     "t": 2012.5,
+     "swaps": 414,
+     "filed": 0.572
+    },
+    {
+     "month": "2012-08",
+     "t": 2012.583,
+     "swaps": 337,
+     "filed": 0.534
+    },
+    {
+     "month": "2012-09",
+     "t": 2012.667,
+     "swaps": 253,
+     "filed": 0.498
+    },
+    {
+     "month": "2012-10",
+     "t": 2012.75,
+     "swaps": 313,
+     "filed": 0.466
+    },
+    {
+     "month": "2012-11",
+     "t": 2012.833,
+     "swaps": 253,
+     "filed": 0.502
+    },
+    {
+     "month": "2012-12",
+     "t": 2012.917,
+     "swaps": 255,
+     "filed": 0.565
+    },
+    {
+     "month": "2013-01",
+     "t": 2013.0,
+     "swaps": 234,
+     "filed": 0.0
+    },
+    {
+     "month": "2013-07",
+     "t": 2013.5,
+     "swaps": 538,
+     "filed": 0.002
+    },
+    {
+     "month": "2014-01",
+     "t": 2014.0,
+     "swaps": 361,
+     "filed": 0.003
+    },
+    {
+     "month": "2014-07",
+     "t": 2014.5,
+     "swaps": 353,
+     "filed": 0.003
+    },
+    {
+     "month": "2015-01",
+     "t": 2015.0,
+     "swaps": 284,
+     "filed": 0.102
+    },
+    {
+     "month": "2015-07",
+     "t": 2015.5,
+     "swaps": 517,
+     "filed": 0.058
+    },
+    {
+     "month": "2016-01",
+     "t": 2016.0,
+     "swaps": 328,
+     "filed": 0.07
+    },
+    {
+     "month": "2016-07",
+     "t": 2016.5,
+     "swaps": 570,
+     "filed": 0.016
+    },
+    {
+     "month": "2017-01",
+     "t": 2017.0,
+     "swaps": 349,
+     "filed": 0.003
+    },
+    {
+     "month": "2017-07",
+     "t": 2017.5,
+     "swaps": 519,
+     "filed": 0.013
+    },
+    {
+     "month": "2018-01",
+     "t": 2018.0,
+     "swaps": 297,
+     "filed": 0.044
+    },
+    {
+     "month": "2018-07",
+     "t": 2018.5,
+     "swaps": 461,
+     "filed": 0.061
+    },
+    {
+     "month": "2019-01",
+     "t": 2019.0,
+     "swaps": 341,
+     "filed": 0.047
+    },
+    {
+     "month": "2019-07",
+     "t": 2019.5,
+     "swaps": 512,
+     "filed": 0.059
+    },
+    {
+     "month": "2020-01",
+     "t": 2020.0,
+     "swaps": 249,
+     "filed": 0.068
+    },
+    {
+     "month": "2020-07",
+     "t": 2020.5,
+     "swaps": 80,
+     "filed": 0.062
+    },
+    {
+     "month": "2021-01",
+     "t": 2021.0,
+     "swaps": 110,
+     "filed": 0.109
+    },
+    {
+     "month": "2021-07",
+     "t": 2021.5,
+     "swaps": 250,
+     "filed": 0.088
+    },
+    {
+     "month": "2022-01",
+     "t": 2022.0,
+     "swaps": 295,
+     "filed": 0.064
+    },
+    {
+     "month": "2022-07",
+     "t": 2022.5,
+     "swaps": 481,
+     "filed": 0.046
+    },
+    {
+     "month": "2023-01",
+     "t": 2023.0,
+     "swaps": 437,
+     "filed": 0.078
+    },
+    {
+     "month": "2023-07",
+     "t": 2023.5,
+     "swaps": 970,
+     "filed": 0.071
+    },
+    {
+     "month": "2024-01",
+     "t": 2024.0,
+     "swaps": 386,
+     "filed": 0.036
+    },
+    {
+     "month": "2024-07",
+     "t": 2024.5,
+     "swaps": 675,
+     "filed": 0.052
+    },
+    {
+     "month": "2024-10",
+     "t": 2024.75,
+     "swaps": 524,
+     "filed": 0.042
+    },
+    {
+     "month": "2024-11",
+     "t": 2024.833,
+     "swaps": 444,
+     "filed": 0.056
+    },
+    {
+     "month": "2024-12",
+     "t": 2024.917,
+     "swaps": 619,
+     "filed": 0.048
+    },
+    {
+     "month": "2025-01",
+     "t": 2025.0,
+     "swaps": 471,
+     "filed": 0.059
+    },
+    {
+     "month": "2025-04",
+     "t": 2025.25,
+     "swaps": 572,
+     "filed": 0.054
+    },
+    {
+     "month": "2025-07",
+     "t": 2025.5,
+     "swaps": 962,
+     "filed": 0.035
+    },
+    {
+     "month": "2025-10",
+     "t": 2025.75,
+     "swaps": 559,
+     "filed": 0.034
+    },
+    {
+     "month": "2026-01",
+     "t": 2026.0,
+     "swaps": 550,
+     "filed": 0.035
+    },
+    {
+     "month": "2026-04",
+     "t": 2026.25,
+     "swaps": 526,
+     "filed": 0.057
+    },
+    {
+     "month": "2026-07",
+     "t": 2026.5,
+     "swaps": 762,
+     "filed": 0.045
+    }
+   ],
+   "examples": [
+    {
+     "date": "2024-07-27",
+     "tail": "N331NW",
+     "inbound": "2790 MSY-DTW",
+     "dueIn": "14:50",
+     "arrivalDelay": -21,
+     "outbound": "2559 DTW-RSW",
+     "dueOut": "14:07",
+     "departureDelay": 84,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 80,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-01-09",
+     "tail": "N361NW",
+     "inbound": "1137 ALB-ATL",
+     "dueIn": "16:57",
+     "arrivalDelay": -8,
+     "outbound": "3163 ATL-BHM",
+     "dueOut": "16:55",
+     "departureDelay": 61,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 7,
+      "airSystem": 0,
+      "weather": 53
+     }
+    },
+    {
+     "date": "2025-01-24",
+     "tail": "N303DU",
+     "inbound": "2005 BOI-SLC",
+     "dueIn": "19:19",
+     "arrivalDelay": -29,
+     "outbound": "1586 SLC-DEN",
+     "dueOut": "17:45",
+     "departureDelay": 123,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 123,
+      "airSystem": 2,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-04-30",
+     "tail": "N361NW",
+     "inbound": "1557 BNA-DTW",
+     "dueIn": "16:50",
+     "arrivalDelay": -22,
+     "outbound": "1612 DTW-AUS",
+     "dueOut": "15:54",
+     "departureDelay": 97,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 0,
+      "airSystem": 94,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-01-10",
+     "tail": "N988AT",
+     "inbound": "3180 JAN-ATL",
+     "dueIn": "21:32",
+     "arrivalDelay": -6,
+     "outbound": "3117 ATL-JAN",
+     "dueOut": "21:30",
+     "departureDelay": 78,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 77,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-04-01",
+     "tail": "N317DN",
+     "inbound": "733 FLL-MSP",
+     "dueIn": "21:33",
+     "arrivalDelay": -9,
+     "outbound": "2967 MSP-DFW",
+     "dueOut": "21:20",
+     "departureDelay": 95,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 91,
+      "airSystem": 0,
+      "weather": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "Endeavor",
+   "late": {
+    "flights": 560,
+    "filed": 0.975,
+    "minutes": {
+     "airline": 0.1295,
+     "lateAircraft": 0.7452,
+     "airSystem": 0.0994,
+     "weather": 0.0259
+    }
+   },
+   "swapped": {
+    "flights": 155,
+    "filed": 0.0129,
+    "minutes": {
+     "airline": 0.8984,
+     "lateAircraft": 0.016,
+     "airSystem": 0.0757,
+     "weather": 0.0099
+    }
+   },
+   "onTime": {
+    "flights": 46,
+    "filed": 0.0,
+    "minutes": {
+     "airline": 0.5586,
+     "lateAircraft": 0.0,
+     "airSystem": 0.3141,
+     "weather": 0.1194
+    }
+   },
+   "history": [
+    {
+     "month": "2007-01",
+     "t": 2007.0,
+     "swaps": 90,
+     "filed": 0.144
+    },
+    {
+     "month": "2007-07",
+     "t": 2007.5,
+     "swaps": 103,
+     "filed": 0.107
+    },
+    {
+     "month": "2008-01",
+     "t": 2008.0,
+     "swaps": 166,
+     "filed": 0.096
+    },
+    {
+     "month": "2008-07",
+     "t": 2008.5,
+     "swaps": 83,
+     "filed": 0.072
+    },
+    {
+     "month": "2009-01",
+     "t": 2009.0,
+     "swaps": 50,
+     "filed": 0.04
+    },
+    {
+     "month": "2009-07",
+     "t": 2009.5,
+     "swaps": 138,
+     "filed": 0.058
+    },
+    {
+     "month": "2010-01",
+     "t": 2010.0,
+     "swaps": 45,
+     "filed": 0.067
+    },
+    {
+     "month": "2010-07",
+     "t": 2010.5,
+     "swaps": 155,
+     "filed": 0.039
+    },
+    {
+     "month": "2013-01",
+     "t": 2013.0,
+     "swaps": 122,
+     "filed": 0.049
+    },
+    {
+     "month": "2013-07",
+     "t": 2013.5,
+     "swaps": 272,
+     "filed": 0.029
+    },
+    {
+     "month": "2018-01",
+     "t": 2018.0,
+     "swaps": 45,
+     "filed": 0.0
+    },
+    {
+     "month": "2018-07",
+     "t": 2018.5,
+     "swaps": 76,
+     "filed": 0.0
+    },
+    {
+     "month": "2019-01",
+     "t": 2019.0,
+     "swaps": 47,
+     "filed": 0.0
+    },
+    {
+     "month": "2019-07",
+     "t": 2019.5,
+     "swaps": 111,
+     "filed": 0.009
+    },
+    {
+     "month": "2020-01",
+     "t": 2020.0,
+     "swaps": 82,
+     "filed": 0.0
+    },
+    {
+     "month": "2021-01",
+     "t": 2021.0,
+     "swaps": 62,
+     "filed": 0.032
+    },
+    {
+     "month": "2021-07",
+     "t": 2021.5,
+     "swaps": 91,
+     "filed": 0.011
+    },
+    {
+     "month": "2022-01",
+     "t": 2022.0,
+     "swaps": 83,
+     "filed": 0.024
+    },
+    {
+     "month": "2022-07",
+     "t": 2022.5,
+     "swaps": 96,
+     "filed": 0.0
+    },
+    {
+     "month": "2023-01",
+     "t": 2023.0,
+     "swaps": 69,
+     "filed": 0.014
+    },
+    {
+     "month": "2023-07",
+     "t": 2023.5,
+     "swaps": 62,
+     "filed": 0.097
+    },
+    {
+     "month": "2024-01",
+     "t": 2024.0,
+     "swaps": 103,
+     "filed": 0.0
+    },
+    {
+     "month": "2024-07",
+     "t": 2024.5,
+     "swaps": 117,
+     "filed": 0.009
+    },
+    {
+     "month": "2024-10",
+     "t": 2024.75,
+     "swaps": 38,
+     "filed": 0.026
+    },
+    {
+     "month": "2024-11",
+     "t": 2024.833,
+     "swaps": 51,
+     "filed": 0.0
+    },
+    {
+     "month": "2024-12",
+     "t": 2024.917,
+     "swaps": 101,
+     "filed": 0.03
+    }
+   ],
+   "examples": [
+    {
+     "date": "2024-07-09",
+     "tail": "N912XJ",
+     "inbound": "5210 MYR-LGA",
+     "dueIn": "08:56",
+     "arrivalDelay": -17,
+     "outbound": "4983 LGA-TYS",
+     "dueOut": "08:40",
+     "departureDelay": 71,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 49,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2024-07-11",
+     "tail": "N186PQ",
+     "inbound": "5099 CLT-LGA",
+     "dueIn": "08:59",
+     "arrivalDelay": -3,
+     "outbound": "5016 LGA-CVG",
+     "dueOut": "07:05",
+     "departureDelay": 164,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 153,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2024-07-11",
+     "tail": "N301PQ",
+     "inbound": "4933 BNA-LGA",
+     "dueIn": "23:20",
+     "arrivalDelay": -19,
+     "outbound": "5417 LGA-ROC",
+     "dueOut": "21:57",
+     "departureDelay": 102,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 89,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2024-07-30",
+     "tail": "N186GJ",
+     "inbound": "5005 MYR-LGA",
+     "dueIn": "15:05",
+     "arrivalDelay": -8,
+     "outbound": "5092 LGA-RDU",
+     "dueOut": "11:45",
+     "departureDelay": 230,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 214,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2024-07-30",
+     "tail": "N934XJ",
+     "inbound": "5469 SHV-ATL",
+     "dueIn": "17:05",
+     "arrivalDelay": -29,
+     "outbound": "5144 ATL-EVV",
+     "dueOut": "16:02",
+     "departureDelay": 87,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 77,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2024-10-13",
+     "tail": "N927XJ",
+     "inbound": "5210 MYR-LGA",
+     "dueIn": "17:40",
+     "arrivalDelay": -23,
+     "outbound": "4904 LGA-DSM",
+     "dueOut": "17:30",
+     "departureDelay": 31,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 31,
+      "airSystem": 9,
+      "weather": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "Envoy",
+   "late": {
+    "flights": 4523,
+    "filed": 0.9122,
+    "minutes": {
+     "airline": 0.1116,
+     "lateAircraft": 0.6387,
+     "airSystem": 0.1291,
+     "weather": 0.1202
+    }
+   },
+   "swapped": {
+    "flights": 1457,
+    "filed": 0.9822,
+    "minutes": {
+     "airline": 0.1698,
+     "lateAircraft": 0.7052,
+     "airSystem": 0.0692,
+     "weather": 0.0553
+    }
+   },
+   "onTime": {
+    "flights": 494,
+    "filed": 0.002,
+    "minutes": {
+     "airline": 0.5402,
+     "lateAircraft": 0.0019,
+     "airSystem": 0.137,
+     "weather": 0.3208
+    }
+   },
+   "history": [
+    {
+     "month": "2003-07",
+     "t": 2003.5,
+     "swaps": 345,
+     "filed": 0.142
+    },
+    {
+     "month": "2004-01",
+     "t": 2004.0,
+     "swaps": 269,
+     "filed": 0.171
+    },
+    {
+     "month": "2004-07",
+     "t": 2004.5,
+     "swaps": 480,
+     "filed": 0.179
+    },
+    {
+     "month": "2005-01",
+     "t": 2005.0,
+     "swaps": 197,
+     "filed": 0.269
+    },
+    {
+     "month": "2005-07",
+     "t": 2005.5,
+     "swaps": 316,
+     "filed": 0.206
+    },
+    {
+     "month": "2006-01",
+     "t": 2006.0,
+     "swaps": 258,
+     "filed": 0.163
+    },
+    {
+     "month": "2006-07",
+     "t": 2006.5,
+     "swaps": 354,
+     "filed": 0.206
+    },
+    {
+     "month": "2007-01",
+     "t": 2007.0,
+     "swaps": 193,
+     "filed": 0.254
+    },
+    {
+     "month": "2007-07",
+     "t": 2007.5,
+     "swaps": 348,
+     "filed": 0.264
+    },
+    {
+     "month": "2008-01",
+     "t": 2008.0,
+     "swaps": 246,
+     "filed": 0.252
+    },
+    {
+     "month": "2008-07",
+     "t": 2008.5,
+     "swaps": 479,
+     "filed": 0.205
+    },
+    {
+     "month": "2009-01",
+     "t": 2009.0,
+     "swaps": 200,
+     "filed": 0.195
+    },
+    {
+     "month": "2009-07",
+     "t": 2009.5,
+     "swaps": 398,
+     "filed": 0.178
+    },
+    {
+     "month": "2010-01",
+     "t": 2010.0,
+     "swaps": 234,
+     "filed": 0.252
+    },
+    {
+     "month": "2010-07",
+     "t": 2010.5,
+     "swaps": 281,
+     "filed": 0.199
+    },
+    {
+     "month": "2011-01",
+     "t": 2011.0,
+     "swaps": 184,
+     "filed": 0.185
+    },
+    {
+     "month": "2011-07",
+     "t": 2011.5,
+     "swaps": 304,
+     "filed": 0.194
+    },
+    {
+     "month": "2012-01",
+     "t": 2012.0,
+     "swaps": 202,
+     "filed": 0.129
+    },
+    {
+     "month": "2012-02",
+     "t": 2012.083,
+     "swaps": 157,
+     "filed": 0.159
+    },
+    {
+     "month": "2012-03",
+     "t": 2012.167,
+     "swaps": 244,
+     "filed": 0.172
+    },
+    {
+     "month": "2012-04",
+     "t": 2012.25,
+     "swaps": 263,
+     "filed": 0.129
+    },
+    {
+     "month": "2012-05",
+     "t": 2012.333,
+     "swaps": 264,
+     "filed": 0.125
+    },
+    {
+     "month": "2012-06",
+     "t": 2012.417,
+     "swaps": 441,
+     "filed": 0.15
+    },
+    {
+     "month": "2012-07",
+     "t": 2012.5,
+     "swaps": 599,
+     "filed": 0.215
+    },
+    {
+     "month": "2012-08",
+     "t": 2012.583,
+     "swaps": 469,
+     "filed": 0.175
+    },
+    {
+     "month": "2012-09",
+     "t": 2012.667,
+     "swaps": 192,
+     "filed": 0.12
+    },
+    {
+     "month": "2012-10",
+     "t": 2012.75,
+     "swaps": 248,
+     "filed": 0.129
+    },
+    {
+     "month": "2012-11",
+     "t": 2012.833,
+     "swaps": 230,
+     "filed": 0.417
+    },
+    {
+     "month": "2012-12",
+     "t": 2012.917,
+     "swaps": 234,
+     "filed": 0.192
+    },
+    {
+     "month": "2013-01",
+     "t": 2013.0,
+     "swaps": 367,
+     "filed": 0.237
+    },
+    {
+     "month": "2013-07",
+     "t": 2013.5,
+     "swaps": 571,
+     "filed": 0.236
+    },
+    {
+     "month": "2014-01",
+     "t": 2014.0,
+     "swaps": 177,
+     "filed": 0.904
+    },
+    {
+     "month": "2014-07",
+     "t": 2014.5,
+     "swaps": 152,
+     "filed": 0.98
+    },
+    {
+     "month": "2015-01",
+     "t": 2015.0,
+     "swaps": 151,
+     "filed": 0.901
+    },
+    {
+     "month": "2015-07",
+     "t": 2015.5,
+     "swaps": 147,
+     "filed": 0.966
+    },
+    {
+     "month": "2018-01",
+     "t": 2018.0,
+     "swaps": 129,
+     "filed": 0.977
+    },
+    {
+     "month": "2018-07",
+     "t": 2018.5,
+     "swaps": 189,
+     "filed": 0.958
+    },
+    {
+     "month": "2019-01",
+     "t": 2019.0,
+     "swaps": 98,
+     "filed": 0.98
+    },
+    {
+     "month": "2019-07",
+     "t": 2019.5,
+     "swaps": 311,
+     "filed": 0.977
+    },
+    {
+     "month": "2020-01",
+     "t": 2020.0,
+     "swaps": 178,
+     "filed": 0.978
+    },
+    {
+     "month": "2020-07",
+     "t": 2020.5,
+     "swaps": 69,
+     "filed": 1.0
+    },
+    {
+     "month": "2021-01",
+     "t": 2021.0,
+     "swaps": 41,
+     "filed": 0.976
+    },
+    {
+     "month": "2021-07",
+     "t": 2021.5,
+     "swaps": 187,
+     "filed": 0.979
+    },
+    {
+     "month": "2022-01",
+     "t": 2022.0,
+     "swaps": 68,
+     "filed": 0.971
+    },
+    {
+     "month": "2022-07",
+     "t": 2022.5,
+     "swaps": 142,
+     "filed": 0.979
+    },
+    {
+     "month": "2023-01",
+     "t": 2023.0,
+     "swaps": 59,
+     "filed": 0.983
+    },
+    {
+     "month": "2023-07",
+     "t": 2023.5,
+     "swaps": 88,
+     "filed": 0.989
+    },
+    {
+     "month": "2024-01",
+     "t": 2024.0,
+     "swaps": 115,
+     "filed": 0.991
+    },
+    {
+     "month": "2024-07",
+     "t": 2024.5,
+     "swaps": 264,
+     "filed": 0.996
+    },
+    {
+     "month": "2024-10",
+     "t": 2024.75,
+     "swaps": 128,
+     "filed": 0.961
+    },
+    {
+     "month": "2024-11",
+     "t": 2024.833,
+     "swaps": 81,
+     "filed": 0.988
+    },
+    {
+     "month": "2024-12",
+     "t": 2024.917,
+     "swaps": 117,
+     "filed": 0.991
+    },
+    {
+     "month": "2025-01",
+     "t": 2025.0,
+     "swaps": 101,
+     "filed": 1.0
+    },
+    {
+     "month": "2025-04",
+     "t": 2025.25,
+     "swaps": 159,
+     "filed": 0.962
+    },
+    {
+     "month": "2025-07",
+     "t": 2025.5,
+     "swaps": 266,
+     "filed": 0.996
+    },
+    {
+     "month": "2025-10",
+     "t": 2025.75,
+     "swaps": 146,
+     "filed": 1.0
+    },
+    {
+     "month": "2026-01",
+     "t": 2026.0,
+     "swaps": 174,
+     "filed": 0.983
+    },
+    {
+     "month": "2026-04",
+     "t": 2026.25,
+     "swaps": 227,
+     "filed": 0.987
+    },
+    {
+     "month": "2026-07",
+     "t": 2026.5,
+     "swaps": 258,
+     "filed": 0.969
+    }
+   ],
+   "examples": [
+    {
+     "date": "2024-07-21",
+     "tail": "N223NN",
+     "inbound": "3854 ELP-DFW",
+     "dueIn": "21:24",
+     "arrivalDelay": -14,
+     "outbound": "3317 DFW-LBB",
+     "dueOut": "21:05",
+     "departureDelay": 50,
+     "minutes": {
+      "lateAircraft": 45,
+      "airline": 0,
+      "airSystem": 6,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2024-10-11",
+     "tail": "N311VE",
+     "inbound": "3468 ABI-DFW",
+     "dueIn": "14:57",
+     "arrivalDelay": -11,
+     "outbound": "3689 DFW-OKC",
+     "dueOut": "14:41",
+     "departureDelay": 63,
+     "minutes": {
+      "lateAircraft": 37,
+      "airline": 15,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-01-05",
+     "tail": "N761RW",
+     "inbound": "4049 CLE-ORD",
+     "dueIn": "13:38",
+     "arrivalDelay": -7,
+     "outbound": "3946 ORD-MSY",
+     "dueOut": "13:23",
+     "departureDelay": 80,
+     "minutes": {
+      "lateAircraft": 48,
+      "airline": 32,
+      "airSystem": 3,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-04-29",
+     "tail": "N321JS",
+     "inbound": "3877 CMI-ORD",
+     "dueIn": "12:20",
+     "arrivalDelay": -18,
+     "outbound": "3951 ORD-ABQ",
+     "dueOut": "12:17",
+     "departureDelay": 34,
+     "minutes": {
+      "lateAircraft": 25,
+      "airline": 9,
+      "airSystem": 20,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-04-08",
+     "tail": "N246NN",
+     "inbound": "4018 AEX-DFW",
+     "dueIn": "11:37",
+     "arrivalDelay": -14,
+     "outbound": "3801 DFW-RAP",
+     "dueOut": "11:10",
+     "departureDelay": 48,
+     "minutes": {
+      "lateAircraft": 44,
+      "airline": 0,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-04-09",
+     "tail": "N241NN",
+     "inbound": "3809 RDU-ORD",
+     "dueIn": "15:04",
+     "arrivalDelay": -21,
+     "outbound": "3540 ORD-COU",
+     "dueOut": "14:27",
+     "departureDelay": 47,
+     "minutes": {
+      "lateAircraft": 31,
+      "airline": 0,
+      "airSystem": 0,
+      "weather": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "Frontier",
+   "late": {
+    "flights": 1729,
+    "filed": 0.9451,
+    "minutes": {
+     "airline": 0.1399,
+     "lateAircraft": 0.7788,
+     "airSystem": 0.0654,
+     "weather": 0.016
+    }
+   },
+   "swapped": {
+    "flights": 326,
+    "filed": 0.954,
+    "minutes": {
+     "airline": 0.2212,
+     "lateAircraft": 0.7182,
+     "airSystem": 0.0461,
+     "weather": 0.0145
+    }
+   },
+   "onTime": {
+    "flights": 425,
+    "filed": 0.0024,
+    "minutes": {
+     "airline": 0.6498,
+     "lateAircraft": 0.0,
+     "airSystem": 0.2621,
+     "weather": 0.088
+    }
+   },
+   "history": [
+    {
+     "month": "2005-07",
+     "t": 2005.5,
+     "swaps": 31,
+     "filed": 1.0
+    },
+    {
+     "month": "2009-07",
+     "t": 2009.5,
+     "swaps": 52,
+     "filed": 0.981
+    },
+    {
+     "month": "2010-07",
+     "t": 2010.5,
+     "swaps": 70,
+     "filed": 0.986
+    },
+    {
+     "month": "2011-01",
+     "t": 2011.0,
+     "swaps": 40,
+     "filed": 0.725
+    },
+    {
+     "month": "2011-07",
+     "t": 2011.5,
+     "swaps": 80,
+     "filed": 0.912
+    },
+    {
+     "month": "2012-03",
+     "t": 2012.167,
+     "swaps": 49,
+     "filed": 0.776
+    },
+    {
+     "month": "2012-05",
+     "t": 2012.333,
+     "swaps": 30,
+     "filed": 0.7
+    },
+    {
+     "month": "2012-06",
+     "t": 2012.417,
+     "swaps": 59,
+     "filed": 0.797
+    },
+    {
+     "month": "2012-07",
+     "t": 2012.5,
+     "swaps": 61,
+     "filed": 0.705
+    },
+    {
+     "month": "2012-08",
+     "t": 2012.583,
+     "swaps": 49,
+     "filed": 0.837
+    },
+    {
+     "month": "2012-09",
+     "t": 2012.667,
+     "swaps": 67,
+     "filed": 0.881
+    },
+    {
+     "month": "2012-10",
+     "t": 2012.75,
+     "swaps": 73,
+     "filed": 0.877
+    },
+    {
+     "month": "2012-11",
+     "t": 2012.833,
+     "swaps": 31,
+     "filed": 0.903
+    },
+    {
+     "month": "2013-07",
+     "t": 2013.5,
+     "swaps": 64,
+     "filed": 0.594
+    },
+    {
+     "month": "2014-07",
+     "t": 2014.5,
+     "swaps": 30,
+     "filed": 0.633
+    },
+    {
+     "month": "2017-07",
+     "t": 2017.5,
+     "swaps": 67,
+     "filed": 0.881
+    },
+    {
+     "month": "2018-07",
+     "t": 2018.5,
+     "swaps": 57,
+     "filed": 0.789
+    },
+    {
+     "month": "2019-07",
+     "t": 2019.5,
+     "swaps": 67,
+     "filed": 0.672
+    },
+    {
+     "month": "2021-07",
+     "t": 2021.5,
+     "swaps": 39,
+     "filed": 0.769
+    },
+    {
+     "month": "2024-07",
+     "t": 2024.5,
+     "swaps": 47,
+     "filed": 1.0
+    },
+    {
+     "month": "2024-10",
+     "t": 2024.75,
+     "swaps": 38,
+     "filed": 1.0
+    },
+    {
+     "month": "2025-04",
+     "t": 2025.25,
+     "swaps": 51,
+     "filed": 0.902
+    },
+    {
+     "month": "2025-07",
+     "t": 2025.5,
+     "swaps": 30,
+     "filed": 0.933
+    },
+    {
+     "month": "2025-10",
+     "t": 2025.75,
+     "swaps": 39,
+     "filed": 0.974
+    },
+    {
+     "month": "2026-04",
+     "t": 2026.25,
+     "swaps": 44,
+     "filed": 0.977
+    },
+    {
+     "month": "2026-07",
+     "t": 2026.5,
+     "swaps": 66,
+     "filed": 0.955
+    }
+   ],
+   "examples": [
+    {
+     "date": "2024-10-10",
+     "tail": "N625FR",
+     "inbound": "3156 LAX-DEN",
+     "dueIn": "11:54",
+     "arrivalDelay": -6,
+     "outbound": "4070 DEN-DFW",
+     "dueOut": "11:42",
+     "departureDelay": 100,
+     "minutes": {
+      "lateAircraft": 71,
+      "airline": 16,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-01-12",
+     "tail": "N637FR",
+     "inbound": "1094 SFO-DEN",
+     "dueIn": "09:40",
+     "arrivalDelay": -22,
+     "outbound": "2356 DEN-SAT",
+     "dueOut": "08:43",
+     "departureDelay": 101,
+     "minutes": {
+      "lateAircraft": 90,
+      "airline": 11,
+      "airSystem": 5,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-04-13",
+     "tail": "N356FR",
+     "inbound": "1149 MSP-DEN",
+     "dueIn": "07:16",
+     "arrivalDelay": -8,
+     "outbound": "2015 DEN-LAS",
+     "dueOut": "07:00",
+     "departureDelay": 49,
+     "minutes": {
+      "lateAircraft": 41,
+      "airline": 0,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-10-31",
+     "tail": "N620FR",
+     "inbound": "4928 SAN-DEN",
+     "dueIn": "21:28",
+     "arrivalDelay": -12,
+     "outbound": "2141 DEN-PHX",
+     "dueOut": "21:19",
+     "departureDelay": 116,
+     "minutes": {
+      "lateAircraft": 52,
+      "airline": 64,
+      "airSystem": 11,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-04-26",
+     "tail": "N387FR",
+     "inbound": "4855 IAH-DEN",
+     "dueIn": "11:26",
+     "arrivalDelay": -28,
+     "outbound": "3376 DEN-MCI",
+     "dueOut": "10:45",
+     "departureDelay": 96,
+     "minutes": {
+      "lateAircraft": 58,
+      "airline": 35,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-07-20",
+     "tail": "N369FR",
+     "inbound": "689 DCA-DEN",
+     "dueIn": "20:07",
+     "arrivalDelay": -17,
+     "outbound": "1093 DEN-SFO",
+     "dueOut": "18:58",
+     "departureDelay": 107,
+     "minutes": {
+      "lateAircraft": 97,
+      "airline": 0,
+      "airSystem": 7,
+      "weather": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "Hawaiian",
+   "late": {
+    "flights": 407,
+    "filed": 0.8747,
+    "minutes": {
+     "airline": 0.3366,
+     "lateAircraft": 0.6578,
+     "airSystem": 0.0,
+     "weather": 0.0028
+    }
+   },
+   "swapped": {
+    "flights": 66,
+    "filed": 0.1667,
+    "minutes": {
+     "airline": 0.8656,
+     "lateAircraft": 0.1279,
+     "airSystem": 0.0,
+     "weather": 0.0065
+    }
+   },
+   "onTime": {
+    "flights": 71,
+    "filed": 0.0,
+    "minutes": {
+     "airline": 0.9308,
+     "lateAircraft": 0.0,
+     "airSystem": 0.0,
+     "weather": 0.0008
+    }
+   },
+   "history": [],
+   "examples": [
+    {
+     "date": "2024-07-05",
+     "tail": "N487HA",
+     "inbound": "307 KOA-HNL",
+     "dueIn": "15:59",
+     "arrivalDelay": -3,
+     "outbound": "362 HNL-ITO",
+     "dueOut": "15:15",
+     "departureDelay": 102,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 111,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2024-07-10",
+     "tail": "N360HA",
+     "inbound": "9 LAX-HNL",
+     "dueIn": "20:20",
+     "arrivalDelay": -32,
+     "outbound": "12 HNL-SFO",
+     "dueOut": "14:00",
+     "departureDelay": 443,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 430,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2024-07-11",
+     "tail": "N374HA",
+     "inbound": "5 LAS-HNL",
+     "dueIn": "21:45",
+     "arrivalDelay": -17,
+     "outbound": "4 HNL-LAX",
+     "dueOut": "20:40",
+     "departureDelay": 145,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 160,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-01-02",
+     "tail": "N383HA",
+     "inbound": "9 LAX-HNL",
+     "dueIn": "21:10",
+     "arrivalDelay": -4,
+     "outbound": "96 HNL-SLC",
+     "dueOut": "20:45",
+     "departureDelay": 108,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 121,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-01-24",
+     "tail": "N202HA",
+     "inbound": "91 SJC-HNL",
+     "dueIn": "10:50",
+     "arrivalDelay": -22,
+     "outbound": "100 HNL-OGG",
+     "dueOut": "09:20",
+     "departureDelay": 127,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 130,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-10-23",
+     "tail": "N213HA",
+     "inbound": "623 SFO-HNL",
+     "dueIn": "22:22",
+     "arrivalDelay": -26,
+     "outbound": "96 HNL-SLC",
+     "dueOut": "19:15",
+     "departureDelay": 242,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 249,
+      "airSystem": 0,
+      "weather": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "JetBlue",
+   "late": {
+    "flights": 3508,
+    "filed": 0.9333,
+    "minutes": {
+     "airline": 0.2121,
+     "lateAircraft": 0.6582,
+     "airSystem": 0.1216,
+     "weather": 0.0067
+    }
+   },
+   "swapped": {
+    "flights": 750,
+    "filed": 0.7547,
+    "minutes": {
+     "airline": 0.3445,
+     "lateAircraft": 0.5615,
+     "airSystem": 0.0911,
+     "weather": 0.0022
+    }
+   },
+   "onTime": {
+    "flights": 639,
+    "filed": 0.0,
+    "minutes": {
+     "airline": 0.4987,
+     "lateAircraft": 0.0,
+     "airSystem": 0.4645,
+     "weather": 0.0354
+    }
+   },
+   "history": [
+    {
+     "month": "2008-01",
+     "t": 2008.0,
+     "swaps": 33,
+     "filed": 0.303
+    },
+    {
+     "month": "2008-07",
+     "t": 2008.5,
+     "swaps": 49,
+     "filed": 0.429
+    },
+    {
+     "month": "2009-07",
+     "t": 2009.5,
+     "swaps": 59,
+     "filed": 0.085
+    },
+    {
+     "month": "2010-01",
+     "t": 2010.0,
+     "swaps": 45,
+     "filed": 0.022
+    },
+    {
+     "month": "2010-07",
+     "t": 2010.5,
+     "swaps": 109,
+     "filed": 0.037
+    },
+    {
+     "month": "2011-01",
+     "t": 2011.0,
+     "swaps": 84,
+     "filed": 0.0
+    },
+    {
+     "month": "2011-07",
+     "t": 2011.5,
+     "swaps": 104,
+     "filed": 0.01
+    },
+    {
+     "month": "2012-01",
+     "t": 2012.0,
+     "swaps": 76,
+     "filed": 0.013
+    },
+    {
+     "month": "2012-02",
+     "t": 2012.083,
+     "swaps": 62,
+     "filed": 0.032
+    },
+    {
+     "month": "2012-03",
+     "t": 2012.167,
+     "swaps": 105,
+     "filed": 0.019
+    },
+    {
+     "month": "2012-04",
+     "t": 2012.25,
+     "swaps": 96,
+     "filed": 0.0
+    },
+    {
+     "month": "2012-05",
+     "t": 2012.333,
+     "swaps": 64,
+     "filed": 0.0
+    },
+    {
+     "month": "2012-06",
+     "t": 2012.417,
+     "swaps": 100,
+     "filed": 0.01
+    },
+    {
+     "month": "2012-07",
+     "t": 2012.5,
+     "swaps": 121,
+     "filed": 0.008
+    },
+    {
+     "month": "2012-08",
+     "t": 2012.583,
+     "swaps": 167,
+     "filed": 0.018
+    },
+    {
+     "month": "2012-09",
+     "t": 2012.667,
+     "swaps": 58,
+     "filed": 0.0
+    },
+    {
+     "month": "2012-10",
+     "t": 2012.75,
+     "swaps": 72,
+     "filed": 0.014
+    },
+    {
+     "month": "2012-11",
+     "t": 2012.833,
+     "swaps": 40,
+     "filed": 0.0
+    },
+    {
+     "month": "2012-12",
+     "t": 2012.917,
+     "swaps": 80,
+     "filed": 0.013
+    },
+    {
+     "month": "2013-01",
+     "t": 2013.0,
+     "swaps": 77,
+     "filed": 0.0
+    },
+    {
+     "month": "2013-07",
+     "t": 2013.5,
+     "swaps": 130,
+     "filed": 0.015
+    },
+    {
+     "month": "2014-01",
+     "t": 2014.0,
+     "swaps": 64,
+     "filed": 0.0
+    },
+    {
+     "month": "2014-07",
+     "t": 2014.5,
+     "swaps": 99,
+     "filed": 0.01
+    },
+    {
+     "month": "2015-01",
+     "t": 2015.0,
+     "swaps": 44,
+     "filed": 0.0
+    },
+    {
+     "month": "2015-07",
+     "t": 2015.5,
+     "swaps": 75,
+     "filed": 0.0
+    },
+    {
+     "month": "2016-01",
+     "t": 2016.0,
+     "swaps": 64,
+     "filed": 0.0
+    },
+    {
+     "month": "2016-07",
+     "t": 2016.5,
+     "swaps": 74,
+     "filed": 0.0
+    },
+    {
+     "month": "2017-01",
+     "t": 2017.0,
+     "swaps": 65,
+     "filed": 0.0
+    },
+    {
+     "month": "2017-07",
+     "t": 2017.5,
+     "swaps": 134,
+     "filed": 0.007
+    },
+    {
+     "month": "2018-01",
+     "t": 2018.0,
+     "swaps": 79,
+     "filed": 0.0
+    },
+    {
+     "month": "2018-07",
+     "t": 2018.5,
+     "swaps": 76,
+     "filed": 0.013
+    },
+    {
+     "month": "2019-01",
+     "t": 2019.0,
+     "swaps": 117,
+     "filed": 0.0
+    },
+    {
+     "month": "2019-07",
+     "t": 2019.5,
+     "swaps": 101,
+     "filed": 0.01
+    },
+    {
+     "month": "2020-01",
+     "t": 2020.0,
+     "swaps": 111,
+     "filed": 0.0
+    },
+    {
+     "month": "2021-07",
+     "t": 2021.5,
+     "swaps": 130,
+     "filed": 0.0
+    },
+    {
+     "month": "2022-01",
+     "t": 2022.0,
+     "swaps": 88,
+     "filed": 0.0
+    },
+    {
+     "month": "2022-07",
+     "t": 2022.5,
+     "swaps": 133,
+     "filed": 0.0
+    },
+    {
+     "month": "2023-01",
+     "t": 2023.0,
+     "swaps": 85,
+     "filed": 0.0
+    },
+    {
+     "month": "2023-07",
+     "t": 2023.5,
+     "swaps": 121,
+     "filed": 0.0
+    },
+    {
+     "month": "2024-01",
+     "t": 2024.0,
+     "swaps": 118,
+     "filed": 0.0
+    },
+    {
+     "month": "2024-07",
+     "t": 2024.5,
+     "swaps": 117,
+     "filed": 0.0
+    },
+    {
+     "month": "2024-10",
+     "t": 2024.75,
+     "swaps": 65,
+     "filed": 0.0
+    },
+    {
+     "month": "2024-11",
+     "t": 2024.833,
+     "swaps": 79,
+     "filed": 0.0
+    },
+    {
+     "month": "2024-12",
+     "t": 2024.917,
+     "swaps": 94,
+     "filed": 0.872
+    },
+    {
+     "month": "2025-01",
+     "t": 2025.0,
+     "swaps": 55,
+     "filed": 1.0
+    },
+    {
+     "month": "2025-04",
+     "t": 2025.25,
+     "swaps": 78,
+     "filed": 0.974
+    },
+    {
+     "month": "2025-07",
+     "t": 2025.5,
+     "swaps": 113,
+     "filed": 0.982
+    },
+    {
+     "month": "2025-10",
+     "t": 2025.75,
+     "swaps": 73,
+     "filed": 1.0
+    },
+    {
+     "month": "2026-01",
+     "t": 2026.0,
+     "swaps": 86,
+     "filed": 1.0
+    },
+    {
+     "month": "2026-04",
+     "t": 2026.25,
+     "swaps": 64,
+     "filed": 1.0
+    },
+    {
+     "month": "2026-07",
+     "t": 2026.5,
+     "swaps": 212,
+     "filed": 1.0
+    }
+   ],
+   "examples": [
+    {
+     "date": "2024-07-19",
+     "tail": "N267JB",
+     "inbound": "1486 PIT-BOS",
+     "dueIn": "08:23",
+     "arrivalDelay": -24,
+     "outbound": "2041 BOS-CLE",
+     "dueOut": "08:15",
+     "departureDelay": 45,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 16,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2024-10-25",
+     "tail": "N3044J",
+     "inbound": "400 MSY-BOS",
+     "dueIn": "15:56",
+     "arrivalDelay": -36,
+     "outbound": "349 BOS-SAV",
+     "dueOut": "13:35",
+     "departureDelay": 174,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 174,
+      "airSystem": 2,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-04-10",
+     "tail": "N593JB",
+     "inbound": "808 SJU-BOS",
+     "dueIn": "19:28",
+     "arrivalDelay": -25,
+     "outbound": "2365 BOS-RSW",
+     "dueOut": "18:34",
+     "departureDelay": 103,
+     "minutes": {
+      "lateAircraft": 64,
+      "airline": 25,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-01-15",
+     "tail": "N970JB",
+     "inbound": "1604 SJU-JFK",
+     "dueIn": "11:18",
+     "arrivalDelay": -13,
+     "outbound": "289 JFK-SAN",
+     "dueOut": "11:10",
+     "departureDelay": 83,
+     "minutes": {
+      "lateAircraft": 36,
+      "airline": 19,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-07-05",
+     "tail": "N3240J",
+     "inbound": "2454 DCA-BOS",
+     "dueIn": "12:35",
+     "arrivalDelay": -18,
+     "outbound": "21 BOS-PBI",
+     "dueOut": "09:00",
+     "departureDelay": 327,
+     "minutes": {
+      "lateAircraft": 245,
+      "airline": 73,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-07-08",
+     "tail": "N3195J",
+     "inbound": "884 MCO-JFK",
+     "dueIn": "23:00",
+     "arrivalDelay": -4,
+     "outbound": "1083 JFK-MCO",
+     "dueOut": "21:30",
+     "departureDelay": 158,
+     "minutes": {
+      "lateAircraft": 111,
+      "airline": 13,
+      "airSystem": 0,
+      "weather": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "PSA",
+   "late": {
+    "flights": 5724,
+    "filed": 0.9312,
+    "minutes": {
+     "airline": 0.1665,
+     "lateAircraft": 0.6959,
+     "airSystem": 0.0624,
+     "weather": 0.0742
+    }
+   },
+   "swapped": {
+    "flights": 1574,
+    "filed": 0.9816,
+    "minutes": {
+     "airline": 0.188,
+     "lateAircraft": 0.724,
+     "airSystem": 0.0542,
+     "weather": 0.0334
+    }
+   },
+   "onTime": {
+    "flights": 610,
+    "filed": 0.0016,
+    "minutes": {
+     "airline": 0.7081,
+     "lateAircraft": 0.0075,
+     "airSystem": 0.1064,
+     "weather": 0.1761
+    }
+   },
+   "history": [
+    {
+     "month": "2018-01",
+     "t": 2018.0,
+     "swaps": 109,
+     "filed": 0.982
+    },
+    {
+     "month": "2018-07",
+     "t": 2018.5,
+     "swaps": 112,
+     "filed": 0.973
+    },
+    {
+     "month": "2019-01",
+     "t": 2019.0,
+     "swaps": 97,
+     "filed": 1.0
+    },
+    {
+     "month": "2019-07",
+     "t": 2019.5,
+     "swaps": 181,
+     "filed": 0.983
+    },
+    {
+     "month": "2020-01",
+     "t": 2020.0,
+     "swaps": 247,
+     "filed": 0.988
+    },
+    {
+     "month": "2021-01",
+     "t": 2021.0,
+     "swaps": 32,
+     "filed": 1.0
+    },
+    {
+     "month": "2021-07",
+     "t": 2021.5,
+     "swaps": 140,
+     "filed": 1.0
+    },
+    {
+     "month": "2022-01",
+     "t": 2022.0,
+     "swaps": 154,
+     "filed": 0.994
+    },
+    {
+     "month": "2022-07",
+     "t": 2022.5,
+     "swaps": 99,
+     "filed": 0.99
+    },
+    {
+     "month": "2023-01",
+     "t": 2023.0,
+     "swaps": 37,
+     "filed": 1.0
+    },
+    {
+     "month": "2023-07",
+     "t": 2023.5,
+     "swaps": 132,
+     "filed": 1.0
+    },
+    {
+     "month": "2024-01",
+     "t": 2024.0,
+     "swaps": 73,
+     "filed": 0.973
+    },
+    {
+     "month": "2024-07",
+     "t": 2024.5,
+     "swaps": 152,
+     "filed": 0.987
+    },
+    {
+     "month": "2024-10",
+     "t": 2024.75,
+     "swaps": 134,
+     "filed": 1.0
+    },
+    {
+     "month": "2024-11",
+     "t": 2024.833,
+     "swaps": 92,
+     "filed": 1.0
+    },
+    {
+     "month": "2024-12",
+     "t": 2024.917,
+     "swaps": 207,
+     "filed": 0.99
+    },
+    {
+     "month": "2025-01",
+     "t": 2025.0,
+     "swaps": 136,
+     "filed": 0.978
+    },
+    {
+     "month": "2025-04",
+     "t": 2025.25,
+     "swaps": 219,
+     "filed": 0.995
+    },
+    {
+     "month": "2025-07",
+     "t": 2025.5,
+     "swaps": 179,
+     "filed": 0.983
+    },
+    {
+     "month": "2025-10",
+     "t": 2025.75,
+     "swaps": 123,
+     "filed": 0.984
+    },
+    {
+     "month": "2026-01",
+     "t": 2026.0,
+     "swaps": 147,
+     "filed": 0.966
+    },
+    {
+     "month": "2026-04",
+     "t": 2026.25,
+     "swaps": 338,
+     "filed": 0.985
+    },
+    {
+     "month": "2026-07",
+     "t": 2026.5,
+     "swaps": 325,
+     "filed": 0.966
+    }
+   ],
+   "examples": [
+    {
+     "date": "2024-10-30",
+     "tail": "N595NN",
+     "inbound": "5048 DCA-CLT",
+     "dueIn": "12:00",
+     "arrivalDelay": -16,
+     "outbound": "5272 CLT-GPT",
+     "dueOut": "11:15",
+     "departureDelay": 78,
+     "minutes": {
+      "lateAircraft": 29,
+      "airline": 4,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-01-28",
+     "tail": "N612NN",
+     "inbound": "5377 OMA-CLT",
+     "dueIn": "21:50",
+     "arrivalDelay": -27,
+     "outbound": "5629 CLT-HSV",
+     "dueOut": "21:00",
+     "departureDelay": 65,
+     "minutes": {
+      "lateAircraft": 46,
+      "airline": 1,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-04-15",
+     "tail": "N615NN",
+     "inbound": "5645 DAB-CLT",
+     "dueIn": "10:15",
+     "arrivalDelay": -24,
+     "outbound": "5439 CLT-FWA",
+     "dueOut": "09:05",
+     "departureDelay": 81,
+     "minutes": {
+      "lateAircraft": 63,
+      "airline": 0,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-04-22",
+     "tail": "N588NN",
+     "inbound": "5409 FWA-CLT",
+     "dueIn": "13:14",
+     "arrivalDelay": -22,
+     "outbound": "5331 CLT-MYR",
+     "dueOut": "13:09",
+     "departureDelay": 24,
+     "minutes": {
+      "lateAircraft": 23,
+      "airline": 1,
+      "airSystem": 3,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-04-19",
+     "tail": "N510AE",
+     "inbound": "5242 DAY-CLT",
+     "dueIn": "11:45",
+     "arrivalDelay": -15,
+     "outbound": "5180 CLT-HPN",
+     "dueOut": "10:52",
+     "departureDelay": 91,
+     "minutes": {
+      "lateAircraft": 56,
+      "airline": 9,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-07-26",
+     "tail": "N594NN",
+     "inbound": "5469 PNS-PHL",
+     "dueIn": "14:56",
+     "arrivalDelay": -10,
+     "outbound": "5249 PHL-LEX",
+     "dueOut": "14:30",
+     "departureDelay": 79,
+     "minutes": {
+      "lateAircraft": 56,
+      "airline": 23,
+      "airSystem": 7,
+      "weather": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "Republic",
+   "late": {
+    "flights": 6632,
+    "filed": 0.907,
+    "minutes": {
+     "airline": 0.1826,
+     "lateAircraft": 0.6735,
+     "airSystem": 0.1225,
+     "weather": 0.0209
+    }
+   },
+   "swapped": {
+    "flights": 885,
+    "filed": 0.5898,
+    "minutes": {
+     "airline": 0.3935,
+     "lateAircraft": 0.4174,
+     "airSystem": 0.1481,
+     "weather": 0.0409
+    }
+   },
+   "onTime": {
+    "flights": 575,
+    "filed": 0.0017,
+    "minutes": {
+     "airline": 0.4922,
+     "lateAircraft": 0.0005,
+     "airSystem": 0.4196,
+     "weather": 0.0825
+    }
+   },
+   "history": [
+    {
+     "month": "2018-01",
+     "t": 2018.0,
+     "swaps": 59,
+     "filed": 0.475
+    },
+    {
+     "month": "2018-07",
+     "t": 2018.5,
+     "swaps": 47,
+     "filed": 0.404
+    },
+    {
+     "month": "2019-01",
+     "t": 2019.0,
+     "swaps": 47,
+     "filed": 0.617
+    },
+    {
+     "month": "2019-07",
+     "t": 2019.5,
+     "swaps": 68,
+     "filed": 0.529
+    },
+    {
+     "month": "2020-01",
+     "t": 2020.0,
+     "swaps": 79,
+     "filed": 0.582
+    },
+    {
+     "month": "2021-07",
+     "t": 2021.5,
+     "swaps": 106,
+     "filed": 0.585
+    },
+    {
+     "month": "2022-01",
+     "t": 2022.0,
+     "swaps": 57,
+     "filed": 0.579
+    },
+    {
+     "month": "2022-07",
+     "t": 2022.5,
+     "swaps": 103,
+     "filed": 0.65
+    },
+    {
+     "month": "2023-01",
+     "t": 2023.0,
+     "swaps": 54,
+     "filed": 0.574
+    },
+    {
+     "month": "2023-07",
+     "t": 2023.5,
+     "swaps": 42,
+     "filed": 0.643
+    },
+    {
+     "month": "2024-01",
+     "t": 2024.0,
+     "swaps": 57,
+     "filed": 0.632
+    },
+    {
+     "month": "2024-07",
+     "t": 2024.5,
+     "swaps": 70,
+     "filed": 0.643
+    },
+    {
+     "month": "2024-10",
+     "t": 2024.75,
+     "swaps": 61,
+     "filed": 0.557
+    },
+    {
+     "month": "2024-11",
+     "t": 2024.833,
+     "swaps": 86,
+     "filed": 0.628
+    },
+    {
+     "month": "2024-12",
+     "t": 2024.917,
+     "swaps": 88,
+     "filed": 0.648
+    },
+    {
+     "month": "2025-01",
+     "t": 2025.0,
+     "swaps": 57,
+     "filed": 0.509
+    },
+    {
+     "month": "2025-04",
+     "t": 2025.25,
+     "swaps": 139,
+     "filed": 0.424
+    },
+    {
+     "month": "2025-07",
+     "t": 2025.5,
+     "swaps": 107,
+     "filed": 0.533
+    },
+    {
+     "month": "2025-10",
+     "t": 2025.75,
+     "swaps": 92,
+     "filed": 0.576
+    },
+    {
+     "month": "2026-01",
+     "t": 2026.0,
+     "swaps": 130,
+     "filed": 0.646
+    },
+    {
+     "month": "2026-04",
+     "t": 2026.25,
+     "swaps": 154,
+     "filed": 0.669
+    },
+    {
+     "month": "2026-07",
+     "t": 2026.5,
+     "swaps": 182,
+     "filed": 0.632
+    }
+   ],
+   "examples": [
+    {
+     "date": "2025-01-30",
+     "tail": "N427YX",
+     "inbound": "4357 DCA-BOS",
+     "dueIn": "18:04",
+     "arrivalDelay": -9,
+     "outbound": "4452 BOS-LGA",
+     "dueOut": "17:56",
+     "departureDelay": 46,
+     "minutes": {
+      "lateAircraft": 23,
+      "airline": 13,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-04-21",
+     "tail": "N208JQ",
+     "inbound": "5648 CLT-BOS",
+     "dueIn": "08:22",
+     "arrivalDelay": -27,
+     "outbound": "5628 BOS-IND",
+     "dueOut": "08:15",
+     "departureDelay": 20,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 20,
+      "airSystem": 15,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-10-30",
+     "tail": "N864RW",
+     "inbound": "4578 GSO-LGA",
+     "dueIn": "07:35",
+     "arrivalDelay": -26,
+     "outbound": "4729 LGA-ATL",
+     "dueOut": "06:30",
+     "departureDelay": 69,
+     "minutes": {
+      "lateAircraft": 69,
+      "airline": 0,
+      "airSystem": 8,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-04-11",
+     "tail": "N405YX",
+     "inbound": "4619 RDU-ORD",
+     "dueIn": "07:29",
+     "arrivalDelay": -35,
+     "outbound": "4417 ORD-DSM",
+     "dueOut": "06:53",
+     "departureDelay": 31,
+     "minutes": {
+      "lateAircraft": 20,
+      "airline": 0,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-04-12",
+     "tail": "N418YX",
+     "inbound": "4563 MSN-LGA",
+     "dueIn": "11:29",
+     "arrivalDelay": -26,
+     "outbound": "4560 LGA-DCA",
+     "dueOut": "10:11",
+     "departureDelay": 87,
+     "minutes": {
+      "lateAircraft": 70,
+      "airline": 0,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-04-13",
+     "tail": "N129HQ",
+     "inbound": "4596 RDU-LGA",
+     "dueIn": "12:09",
+     "arrivalDelay": -20,
+     "outbound": "4537 LGA-PIT",
+     "dueOut": "11:31",
+     "departureDelay": 47,
+     "minutes": {
+      "lateAircraft": 25,
+      "airline": 0,
+      "airSystem": 0,
+      "weather": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "SkyWest",
+   "late": {
+    "flights": 16194,
+    "filed": 0.3895,
+    "minutes": {
+     "airline": 0.3303,
+     "lateAircraft": 0.321,
+     "airSystem": 0.192,
+     "weather": 0.1551
+    }
+   },
+   "swapped": {
+    "flights": 5075,
+    "filed": 0.2999,
+    "minutes": {
+     "airline": 0.6397,
+     "lateAircraft": 0.2569,
+     "airSystem": 0.0533,
+     "weather": 0.0498
+    }
+   },
+   "onTime": {
+    "flights": 1973,
+    "filed": 0.0537,
+    "minutes": {
+     "airline": 0.6385,
+     "lateAircraft": 0.0627,
+     "airSystem": 0.1205,
+     "weather": 0.1774
+    }
+   },
+   "history": [
+    {
+     "month": "2003-07",
+     "t": 2003.5,
+     "swaps": 45,
+     "filed": 0.067
+    },
+    {
+     "month": "2004-01",
+     "t": 2004.0,
+     "swaps": 72,
+     "filed": 0.125
+    },
+    {
+     "month": "2004-07",
+     "t": 2004.5,
+     "swaps": 89,
+     "filed": 0.135
+    },
+    {
+     "month": "2005-01",
+     "t": 2005.0,
+     "swaps": 99,
+     "filed": 0.121
+    },
+    {
+     "month": "2005-07",
+     "t": 2005.5,
+     "swaps": 150,
+     "filed": 0.073
+    },
+    {
+     "month": "2006-01",
+     "t": 2006.0,
+     "swaps": 180,
+     "filed": 0.1
+    },
+    {
+     "month": "2006-07",
+     "t": 2006.5,
+     "swaps": 250,
+     "filed": 0.296
+    },
+    {
+     "month": "2007-01",
+     "t": 2007.0,
+     "swaps": 217,
+     "filed": 0.309
+    },
+    {
+     "month": "2007-07",
+     "t": 2007.5,
+     "swaps": 268,
+     "filed": 0.433
+    },
+    {
+     "month": "2008-01",
+     "t": 2008.0,
+     "swaps": 179,
+     "filed": 0.503
+    },
+    {
+     "month": "2008-07",
+     "t": 2008.5,
+     "swaps": 285,
+     "filed": 0.253
+    },
+    {
+     "month": "2009-01",
+     "t": 2009.0,
+     "swaps": 209,
+     "filed": 0.0
+    },
+    {
+     "month": "2009-07",
+     "t": 2009.5,
+     "swaps": 231,
+     "filed": 0.0
+    },
+    {
+     "month": "2010-01",
+     "t": 2010.0,
+     "swaps": 272,
+     "filed": 0.0
+    },
+    {
+     "month": "2010-07",
+     "t": 2010.5,
+     "swaps": 290,
+     "filed": 0.0
+    },
+    {
+     "month": "2011-01",
+     "t": 2011.0,
+     "swaps": 331,
+     "filed": 0.0
+    },
+    {
+     "month": "2011-07",
+     "t": 2011.5,
+     "swaps": 370,
+     "filed": 0.0
+    },
+    {
+     "month": "2012-01",
+     "t": 2012.0,
+     "swaps": 273,
+     "filed": 0.0
+    },
+    {
+     "month": "2012-02",
+     "t": 2012.083,
+     "swaps": 198,
+     "filed": 0.0
+    },
+    {
+     "month": "2012-03",
+     "t": 2012.167,
+     "swaps": 300,
+     "filed": 0.0
+    },
+    {
+     "month": "2012-04",
+     "t": 2012.25,
+     "swaps": 243,
+     "filed": 0.0
+    },
+    {
+     "month": "2012-05",
+     "t": 2012.333,
+     "swaps": 207,
+     "filed": 0.0
+    },
+    {
+     "month": "2012-06",
+     "t": 2012.417,
+     "swaps": 255,
+     "filed": 0.0
+    },
+    {
+     "month": "2012-07",
+     "t": 2012.5,
+     "swaps": 265,
+     "filed": 0.0
+    },
+    {
+     "month": "2012-08",
+     "t": 2012.583,
+     "swaps": 262,
+     "filed": 0.0
+    },
+    {
+     "month": "2012-09",
+     "t": 2012.667,
+     "swaps": 178,
+     "filed": 0.0
+    },
+    {
+     "month": "2012-10",
+     "t": 2012.75,
+     "swaps": 184,
+     "filed": 0.0
+    },
+    {
+     "month": "2012-11",
+     "t": 2012.833,
+     "swaps": 196,
+     "filed": 0.0
+    },
+    {
+     "month": "2012-12",
+     "t": 2012.917,
+     "swaps": 241,
+     "filed": 0.0
+    },
+    {
+     "month": "2013-01",
+     "t": 2013.0,
+     "swaps": 268,
+     "filed": 0.0
+    },
+    {
+     "month": "2013-07",
+     "t": 2013.5,
+     "swaps": 288,
+     "filed": 0.0
+    },
+    {
+     "month": "2014-01",
+     "t": 2014.0,
+     "swaps": 217,
+     "filed": 0.0
+    },
+    {
+     "month": "2014-07",
+     "t": 2014.5,
+     "swaps": 329,
+     "filed": 0.0
+    },
+    {
+     "month": "2015-01",
+     "t": 2015.0,
+     "swaps": 247,
+     "filed": 0.0
+    },
+    {
+     "month": "2015-07",
+     "t": 2015.5,
+     "swaps": 294,
+     "filed": 0.0
+    },
+    {
+     "month": "2016-01",
+     "t": 2016.0,
+     "swaps": 256,
+     "filed": 0.0
+    },
+    {
+     "month": "2016-07",
+     "t": 2016.5,
+     "swaps": 301,
+     "filed": 0.0
+    },
+    {
+     "month": "2017-01",
+     "t": 2017.0,
+     "swaps": 314,
+     "filed": 0.0
+    },
+    {
+     "month": "2017-07",
+     "t": 2017.5,
+     "swaps": 579,
+     "filed": 0.003
+    },
+    {
+     "month": "2018-01",
+     "t": 2018.0,
+     "swaps": 551,
+     "filed": 0.009
+    },
+    {
+     "month": "2018-07",
+     "t": 2018.5,
+     "swaps": 503,
+     "filed": 0.002
+    },
+    {
+     "month": "2019-01",
+     "t": 2019.0,
+     "swaps": 512,
+     "filed": 0.004
+    },
+    {
+     "month": "2019-07",
+     "t": 2019.5,
+     "swaps": 751,
+     "filed": 0.004
+    },
+    {
+     "month": "2020-01",
+     "t": 2020.0,
+     "swaps": 649,
+     "filed": 0.331
+    },
+    {
+     "month": "2020-07",
+     "t": 2020.5,
+     "swaps": 63,
+     "filed": 0.302
+    },
+    {
+     "month": "2021-01",
+     "t": 2021.0,
+     "swaps": 173,
+     "filed": 0.312
+    },
+    {
+     "month": "2021-07",
+     "t": 2021.5,
+     "swaps": 1066,
+     "filed": 0.503
+    },
+    {
+     "month": "2022-01",
+     "t": 2022.0,
+     "swaps": 378,
+     "filed": 0.272
+    },
+    {
+     "month": "2022-07",
+     "t": 2022.5,
+     "swaps": 355,
+     "filed": 0.135
+    },
+    {
+     "month": "2023-01",
+     "t": 2023.0,
+     "swaps": 126,
+     "filed": 0.357
+    },
+    {
+     "month": "2023-07",
+     "t": 2023.5,
+     "swaps": 272,
+     "filed": 0.415
+    },
+    {
+     "month": "2024-01",
+     "t": 2024.0,
+     "swaps": 344,
+     "filed": 0.349
+    },
+    {
+     "month": "2024-07",
+     "t": 2024.5,
+     "swaps": 559,
+     "filed": 0.386
+    },
+    {
+     "month": "2024-10",
+     "t": 2024.75,
+     "swaps": 819,
+     "filed": 0.335
+    },
+    {
+     "month": "2024-11",
+     "t": 2024.833,
+     "swaps": 664,
+     "filed": 0.358
+    },
+    {
+     "month": "2024-12",
+     "t": 2024.917,
+     "swaps": 677,
+     "filed": 0.291
+    },
+    {
+     "month": "2025-01",
+     "t": 2025.0,
+     "swaps": 549,
+     "filed": 0.295
+    },
+    {
+     "month": "2025-04",
+     "t": 2025.25,
+     "swaps": 474,
+     "filed": 0.251
+    },
+    {
+     "month": "2025-07",
+     "t": 2025.5,
+     "swaps": 723,
+     "filed": 0.249
+    },
+    {
+     "month": "2025-10",
+     "t": 2025.75,
+     "swaps": 625,
+     "filed": 0.226
+    },
+    {
+     "month": "2026-01",
+     "t": 2026.0,
+     "swaps": 602,
+     "filed": 0.279
+    },
+    {
+     "month": "2026-04",
+     "t": 2026.25,
+     "swaps": 632,
+     "filed": 0.34
+    },
+    {
+     "month": "2026-07",
+     "t": 2026.5,
+     "swaps": 815,
+     "filed": 0.279
+    }
+   ],
+   "examples": [
+    {
+     "date": "2024-07-20",
+     "tail": "N191SY",
+     "inbound": "3446 PDX-SFO",
+     "dueIn": "11:47",
+     "arrivalDelay": -6,
+     "outbound": "3490 SFO-BZN",
+     "dueOut": "10:59",
+     "departureDelay": 81,
+     "minutes": {
+      "lateAircraft": 81,
+      "airline": 0,
+      "airSystem": 2,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2024-07-26",
+     "tail": "N792SK",
+     "inbound": "5770 ASE-DEN",
+     "dueIn": "10:11",
+     "arrivalDelay": -4,
+     "outbound": "5508 DEN-LIT",
+     "dueOut": "09:40",
+     "departureDelay": 63,
+     "minutes": {
+      "lateAircraft": 55,
+      "airline": 0,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2024-10-14",
+     "tail": "N774SK",
+     "inbound": "6489 GCK-DFW",
+     "dueIn": "17:40",
+     "arrivalDelay": -8,
+     "outbound": "4964 DFW-LCH",
+     "dueOut": "16:35",
+     "departureDelay": 82,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 66,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2024-10-28",
+     "tail": "N750SK",
+     "inbound": "6338 FAT-PHX",
+     "dueIn": "21:04",
+     "arrivalDelay": -5,
+     "outbound": "6309 PHX-TUS",
+     "dueOut": "20:19",
+     "departureDelay": 76,
+     "minutes": {
+      "lateAircraft": 63,
+      "airline": 0,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-01-18",
+     "tail": "N727SK",
+     "inbound": "4891 ASE-ORD",
+     "dueIn": "16:55",
+     "arrivalDelay": -4,
+     "outbound": "4993 ORD-MKE",
+     "dueOut": "15:00",
+     "departureDelay": 150,
+     "minutes": {
+      "lateAircraft": 150,
+      "airline": 0,
+      "airSystem": 62,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-04-17",
+     "tail": "N785SK",
+     "inbound": "5274 CRW-ORD",
+     "dueIn": "11:27",
+     "arrivalDelay": -10,
+     "outbound": "5671 ORD-SDF",
+     "dueOut": "10:45",
+     "departureDelay": 68,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 53,
+      "airSystem": 0,
+      "weather": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "Southwest",
+   "late": {
+    "flights": 44666,
+    "filed": 0.9488,
+    "minutes": {
+     "airline": 0.1512,
+     "lateAircraft": 0.7867,
+     "airSystem": 0.0511,
+     "weather": 0.0105
+    }
+   },
+   "swapped": {
+    "flights": 5788,
+    "filed": 0.5007,
+    "minutes": {
+     "airline": 0.6653,
+     "lateAircraft": 0.2568,
+     "airSystem": 0.0643,
+     "weather": 0.012
+    }
+   },
+   "onTime": {
+    "flights": 3192,
+    "filed": 0.3051,
+    "minutes": {
+     "airline": 0.5379,
+     "lateAircraft": 0.1413,
+     "airSystem": 0.2595,
+     "weather": 0.0538
+    }
+   },
+   "history": [
+    {
+     "month": "2003-07",
+     "t": 2003.5,
+     "swaps": 631,
+     "filed": 0.333
+    },
+    {
+     "month": "2004-01",
+     "t": 2004.0,
+     "swaps": 486,
+     "filed": 0.278
+    },
+    {
+     "month": "2004-07",
+     "t": 2004.5,
+     "swaps": 692,
+     "filed": 0.428
+    },
+    {
+     "month": "2005-01",
+     "t": 2005.0,
+     "swaps": 539,
+     "filed": 0.371
+    },
+    {
+     "month": "2005-07",
+     "t": 2005.5,
+     "swaps": 865,
+     "filed": 0.376
+    },
+    {
+     "month": "2006-01",
+     "t": 2006.0,
+     "swaps": 669,
+     "filed": 0.336
+    },
+    {
+     "month": "2006-07",
+     "t": 2006.5,
+     "swaps": 905,
+     "filed": 0.36
+    },
+    {
+     "month": "2007-01",
+     "t": 2007.0,
+     "swaps": 729,
+     "filed": 0.35
+    },
+    {
+     "month": "2007-07",
+     "t": 2007.5,
+     "swaps": 973,
+     "filed": 0.413
+    },
+    {
+     "month": "2008-01",
+     "t": 2008.0,
+     "swaps": 615,
+     "filed": 0.319
+    },
+    {
+     "month": "2008-07",
+     "t": 2008.5,
+     "swaps": 1121,
+     "filed": 0.313
+    },
+    {
+     "month": "2009-01",
+     "t": 2009.0,
+     "swaps": 723,
+     "filed": 0.299
+    },
+    {
+     "month": "2009-07",
+     "t": 2009.5,
+     "swaps": 1099,
+     "filed": 0.384
+    },
+    {
+     "month": "2010-01",
+     "t": 2010.0,
+     "swaps": 746,
+     "filed": 0.389
+    },
+    {
+     "month": "2010-07",
+     "t": 2010.5,
+     "swaps": 1491,
+     "filed": 0.366
+    },
+    {
+     "month": "2011-01",
+     "t": 2011.0,
+     "swaps": 677,
+     "filed": 0.455
+    },
+    {
+     "month": "2011-07",
+     "t": 2011.5,
+     "swaps": 782,
+     "filed": 0.436
+    },
+    {
+     "month": "2012-01",
+     "t": 2012.0,
+     "swaps": 510,
+     "filed": 0.357
+    },
+    {
+     "month": "2012-02",
+     "t": 2012.083,
+     "swaps": 472,
+     "filed": 0.331
+    },
+    {
+     "month": "2012-03",
+     "t": 2012.167,
+     "swaps": 678,
+     "filed": 0.379
+    },
+    {
+     "month": "2012-04",
+     "t": 2012.25,
+     "swaps": 894,
+     "filed": 0.391
+    },
+    {
+     "month": "2012-05",
+     "t": 2012.333,
+     "swaps": 999,
+     "filed": 0.397
+    },
+    {
+     "month": "2012-06",
+     "t": 2012.417,
+     "swaps": 975,
+     "filed": 0.422
+    },
+    {
+     "month": "2012-07",
+     "t": 2012.5,
+     "swaps": 925,
+     "filed": 0.469
+    },
+    {
+     "month": "2012-08",
+     "t": 2012.583,
+     "swaps": 737,
+     "filed": 0.465
+    },
+    {
+     "month": "2012-09",
+     "t": 2012.667,
+     "swaps": 399,
+     "filed": 0.439
+    },
+    {
+     "month": "2012-10",
+     "t": 2012.75,
+     "swaps": 555,
+     "filed": 0.472
+    },
+    {
+     "month": "2012-11",
+     "t": 2012.833,
+     "swaps": 568,
+     "filed": 0.417
+    },
+    {
+     "month": "2012-12",
+     "t": 2012.917,
+     "swaps": 510,
+     "filed": 0.484
+    },
+    {
+     "month": "2013-01",
+     "t": 2013.0,
+     "swaps": 417,
+     "filed": 0.427
+    },
+    {
+     "month": "2013-07",
+     "t": 2013.5,
+     "swaps": 608,
+     "filed": 0.572
+    },
+    {
+     "month": "2014-01",
+     "t": 2014.0,
+     "swaps": 362,
+     "filed": 0.588
+    },
+    {
+     "month": "2014-07",
+     "t": 2014.5,
+     "swaps": 1170,
+     "filed": 0.55
+    },
+    {
+     "month": "2015-01",
+     "t": 2015.0,
+     "swaps": 546,
+     "filed": 0.509
+    },
+    {
+     "month": "2015-07",
+     "t": 2015.5,
+     "swaps": 1102,
+     "filed": 0.486
+    },
+    {
+     "month": "2016-01",
+     "t": 2016.0,
+     "swaps": 509,
+     "filed": 0.452
+    },
+    {
+     "month": "2016-07",
+     "t": 2016.5,
+     "swaps": 676,
+     "filed": 0.555
+    },
+    {
+     "month": "2017-01",
+     "t": 2017.0,
+     "swaps": 422,
+     "filed": 0.517
+    },
+    {
+     "month": "2017-07",
+     "t": 2017.5,
+     "swaps": 603,
+     "filed": 0.551
+    },
+    {
+     "month": "2018-01",
+     "t": 2018.0,
+     "swaps": 546,
+     "filed": 0.399
+    },
+    {
+     "month": "2018-07",
+     "t": 2018.5,
+     "swaps": 1044,
+     "filed": 0.453
+    },
+    {
+     "month": "2019-01",
+     "t": 2019.0,
+     "swaps": 605,
+     "filed": 0.438
+    },
+    {
+     "month": "2019-07",
+     "t": 2019.5,
+     "swaps": 1170,
+     "filed": 0.408
+    },
+    {
+     "month": "2020-01",
+     "t": 2020.0,
+     "swaps": 726,
+     "filed": 0.336
+    },
+    {
+     "month": "2020-07",
+     "t": 2020.5,
+     "swaps": 196,
+     "filed": 0.291
+    },
+    {
+     "month": "2021-01",
+     "t": 2021.0,
+     "swaps": 110,
+     "filed": 0.373
+    },
+    {
+     "month": "2021-07",
+     "t": 2021.5,
+     "swaps": 775,
+     "filed": 0.517
+    },
+    {
+     "month": "2022-01",
+     "t": 2022.0,
+     "swaps": 322,
+     "filed": 0.46
+    },
+    {
+     "month": "2022-07",
+     "t": 2022.5,
+     "swaps": 523,
+     "filed": 0.543
+    },
+    {
+     "month": "2023-01",
+     "t": 2023.0,
+     "swaps": 309,
+     "filed": 0.573
+    },
+    {
+     "month": "2023-07",
+     "t": 2023.5,
+     "swaps": 388,
+     "filed": 0.634
+    },
+    {
+     "month": "2024-01",
+     "t": 2024.0,
+     "swaps": 499,
+     "filed": 0.519
+    },
+    {
+     "month": "2024-07",
+     "t": 2024.5,
+     "swaps": 955,
+     "filed": 0.57
+    },
+    {
+     "month": "2024-10",
+     "t": 2024.75,
+     "swaps": 566,
+     "filed": 0.458
+    },
+    {
+     "month": "2024-11",
+     "t": 2024.833,
+     "swaps": 460,
+     "filed": 0.437
+    },
+    {
+     "month": "2024-12",
+     "t": 2024.917,
+     "swaps": 644,
+     "filed": 0.484
+    },
+    {
+     "month": "2025-01",
+     "t": 2025.0,
+     "swaps": 410,
+     "filed": 0.429
+    },
+    {
+     "month": "2025-04",
+     "t": 2025.25,
+     "swaps": 762,
+     "filed": 0.469
+    },
+    {
+     "month": "2025-07",
+     "t": 2025.5,
+     "swaps": 775,
+     "filed": 0.561
+    },
+    {
+     "month": "2025-10",
+     "t": 2025.75,
+     "swaps": 609,
+     "filed": 0.506
+    },
+    {
+     "month": "2026-01",
+     "t": 2026.0,
+     "swaps": 452,
+     "filed": 0.462
+    },
+    {
+     "month": "2026-04",
+     "t": 2026.25,
+     "swaps": 781,
+     "filed": 0.464
+    },
+    {
+     "month": "2026-07",
+     "t": 2026.5,
+     "swaps": 1253,
+     "filed": 0.545
+    }
+   ],
+   "examples": [
+    {
+     "date": "2024-10-11",
+     "tail": "N8931L",
+     "inbound": "2262 LGA-DAL",
+     "dueIn": "13:15",
+     "arrivalDelay": -23,
+     "outbound": "4283 DAL-SDF",
+     "dueOut": "13:00",
+     "departureDelay": 65,
+     "minutes": {
+      "lateAircraft": 65,
+      "airline": 0,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-04-23",
+     "tail": "N565WN",
+     "inbound": "4422 STL-MDW",
+     "dueIn": "21:10",
+     "arrivalDelay": -17,
+     "outbound": "3471 MDW-MEM",
+     "dueOut": "21:00",
+     "departureDelay": 31,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 18,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-10-23",
+     "tail": "N426WN",
+     "inbound": "157 STL-PHX",
+     "dueIn": "14:15",
+     "arrivalDelay": -2,
+     "outbound": "1040 PHX-BUR",
+     "dueOut": "13:45",
+     "departureDelay": 77,
+     "minutes": {
+      "lateAircraft": 19,
+      "airline": 44,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-01-03",
+     "tail": "N204WN",
+     "inbound": "11 DAL-HOU",
+     "dueIn": "10:50",
+     "arrivalDelay": -20,
+     "outbound": "1968 HOU-MEM",
+     "dueOut": "10:20",
+     "departureDelay": 53,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 43,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-07-02",
+     "tail": "N8612K",
+     "inbound": "4252 AUS-BWI",
+     "dueIn": "13:10",
+     "arrivalDelay": -13,
+     "outbound": "899 BWI-CHS",
+     "dueOut": "11:35",
+     "departureDelay": 131,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 115,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-07-20",
+     "tail": "N8567Z",
+     "inbound": "3449 RNO-MDW",
+     "dueIn": "15:30",
+     "arrivalDelay": -20,
+     "outbound": "4546 MDW-TPA",
+     "dueOut": "14:25",
+     "departureDelay": 102,
+     "minutes": {
+      "lateAircraft": 35,
+      "airline": 0,
+      "airSystem": 50,
+      "weather": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "Spirit",
+   "late": {
+    "flights": 1266,
+    "filed": 0.5774,
+    "minutes": {
+     "airline": 0.216,
+     "lateAircraft": 0.4325,
+     "airSystem": 0.3295,
+     "weather": 0.0196
+    }
+   },
+   "swapped": {
+    "flights": 198,
+    "filed": 0.1616,
+    "minutes": {
+     "airline": 0.5557,
+     "lateAircraft": 0.1315,
+     "airSystem": 0.2886,
+     "weather": 0.023
+    }
+   },
+   "onTime": {
+    "flights": 230,
+    "filed": 0.0174,
+    "minutes": {
+     "airline": 0.5015,
+     "lateAircraft": 0.0066,
+     "airSystem": 0.4288,
+     "weather": 0.0578
+    }
+   },
+   "history": [
+    {
+     "month": "2023-01",
+     "t": 2023.0,
+     "swaps": 45,
+     "filed": 0.067
+    },
+    {
+     "month": "2023-07",
+     "t": 2023.5,
+     "swaps": 56,
+     "filed": 0.196
+    },
+    {
+     "month": "2024-01",
+     "t": 2024.0,
+     "swaps": 52,
+     "filed": 0.173
+    },
+    {
+     "month": "2024-07",
+     "t": 2024.5,
+     "swaps": 68,
+     "filed": 0.25
+    },
+    {
+     "month": "2024-10",
+     "t": 2024.75,
+     "swaps": 44,
+     "filed": 0.114
+    },
+    {
+     "month": "2025-04",
+     "t": 2025.25,
+     "swaps": 34,
+     "filed": 0.147
+    }
+   ],
+   "examples": [
+    {
+     "date": "2024-07-03",
+     "tail": "N994NK",
+     "inbound": "374 EWR-FLL",
+     "dueIn": "19:48",
+     "arrivalDelay": -23,
+     "outbound": "1616 FLL-ACY",
+     "dueOut": "19:33",
+     "departureDelay": 47,
+     "minutes": {
+      "lateAircraft": 32,
+      "airline": 0,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2024-07-08",
+     "tail": "N648NK",
+     "inbound": "834 BNA-LAS",
+     "dueIn": "18:17",
+     "arrivalDelay": -12,
+     "outbound": "612 LAS-MSP",
+     "dueOut": "16:47",
+     "departureDelay": 130,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 1,
+      "airSystem": 125,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2024-07-27",
+     "tail": "N980NK",
+     "inbound": "280 DFW-FLL",
+     "dueIn": "20:02",
+     "arrivalDelay": -20,
+     "outbound": "261 FLL-SJU",
+     "dueOut": "18:34",
+     "departureDelay": 196,
+     "minutes": {
+      "lateAircraft": 56,
+      "airline": 75,
+      "airSystem": 55,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2024-10-25",
+     "tail": "N908NK",
+     "inbound": "903 FLL-LAS",
+     "dueIn": "23:59",
+     "arrivalDelay": -15,
+     "outbound": "3169 LAS-OAK",
+     "dueOut": "22:26",
+     "departureDelay": 144,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 26,
+      "airSystem": 120,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-04-18",
+     "tail": "N981NK",
+     "inbound": "3996 ACY-FLL",
+     "dueIn": "08:27",
+     "arrivalDelay": -35,
+     "outbound": "1314 FLL-CHS",
+     "dueOut": "07:59",
+     "departureDelay": 43,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 37,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-10-17",
+     "tail": "N715NK",
+     "inbound": "1380 ORD-FLL",
+     "dueIn": "15:57",
+     "arrivalDelay": -9,
+     "outbound": "324 FLL-PNS",
+     "dueOut": "14:45",
+     "departureDelay": 119,
+     "minutes": {
+      "lateAircraft": 0,
+      "airline": 119,
+      "airSystem": 0,
+      "weather": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "United",
+   "late": {
+    "flights": 12755,
+    "filed": 0.933,
+    "minutes": {
+     "airline": 0.1944,
+     "lateAircraft": 0.6746,
+     "airSystem": 0.1009,
+     "weather": 0.0301
+    }
+   },
+   "swapped": {
+    "flights": 4937,
+    "filed": 0.998,
+    "minutes": {
+     "airline": 0.1509,
+     "lateAircraft": 0.7872,
+     "airSystem": 0.0518,
+     "weather": 0.0101
+    }
+   },
+   "onTime": {
+    "flights": 6611,
+    "filed": 0.0011,
+    "minutes": {
+     "airline": 0.4613,
+     "lateAircraft": 0.0001,
+     "airSystem": 0.4444,
+     "weather": 0.0935
+    }
+   },
+   "history": [
+    {
+     "month": "2003-07",
+     "t": 2003.5,
+     "swaps": 500,
+     "filed": 0.954
+    },
+    {
+     "month": "2004-01",
+     "t": 2004.0,
+     "swaps": 266,
+     "filed": 0.932
+    },
+    {
+     "month": "2004-07",
+     "t": 2004.5,
+     "swaps": 394,
+     "filed": 0.942
+    },
+    {
+     "month": "2005-01",
+     "t": 2005.0,
+     "swaps": 328,
+     "filed": 0.966
+    },
+    {
+     "month": "2005-07",
+     "t": 2005.5,
+     "swaps": 591,
+     "filed": 0.961
+    },
+    {
+     "month": "2006-01",
+     "t": 2006.0,
+     "swaps": 426,
+     "filed": 0.953
+    },
+    {
+     "month": "2006-07",
+     "t": 2006.5,
+     "swaps": 692,
+     "filed": 0.974
+    },
+    {
+     "month": "2007-01",
+     "t": 2007.0,
+     "swaps": 300,
+     "filed": 0.963
+    },
+    {
+     "month": "2007-07",
+     "t": 2007.5,
+     "swaps": 619,
+     "filed": 0.963
+    },
+    {
+     "month": "2008-01",
+     "t": 2008.0,
+     "swaps": 593,
+     "filed": 0.965
+    },
+    {
+     "month": "2008-07",
+     "t": 2008.5,
+     "swaps": 709,
+     "filed": 0.962
+    },
+    {
+     "month": "2009-01",
+     "t": 2009.0,
+     "swaps": 310,
+     "filed": 0.955
+    },
+    {
+     "month": "2009-07",
+     "t": 2009.5,
+     "swaps": 604,
+     "filed": 0.955
+    },
+    {
+     "month": "2010-01",
+     "t": 2010.0,
+     "swaps": 291,
+     "filed": 0.945
+    },
+    {
+     "month": "2010-07",
+     "t": 2010.5,
+     "swaps": 516,
+     "filed": 0.952
+    },
+    {
+     "month": "2011-01",
+     "t": 2011.0,
+     "swaps": 224,
+     "filed": 0.955
+    },
+    {
+     "month": "2011-07",
+     "t": 2011.5,
+     "swaps": 557,
+     "filed": 0.977
+    },
+    {
+     "month": "2012-01",
+     "t": 2012.0,
+     "swaps": 239,
+     "filed": 0.962
+    },
+    {
+     "month": "2012-02",
+     "t": 2012.083,
+     "swaps": 236,
+     "filed": 0.953
+    },
+    {
+     "month": "2012-03",
+     "t": 2012.167,
+     "swaps": 334,
+     "filed": 0.955
+    },
+    {
+     "month": "2012-04",
+     "t": 2012.25,
+     "swaps": 343,
+     "filed": 0.977
+    },
+    {
+     "month": "2012-05",
+     "t": 2012.333,
+     "swaps": 354,
+     "filed": 0.946
+    },
+    {
+     "month": "2012-06",
+     "t": 2012.417,
+     "swaps": 639,
+     "filed": 0.977
+    },
+    {
+     "month": "2012-07",
+     "t": 2012.5,
+     "swaps": 527,
+     "filed": 0.966
+    },
+    {
+     "month": "2012-08",
+     "t": 2012.583,
+     "swaps": 437,
+     "filed": 0.966
+    },
+    {
+     "month": "2012-09",
+     "t": 2012.667,
+     "swaps": 282,
+     "filed": 0.954
+    },
+    {
+     "month": "2012-10",
+     "t": 2012.75,
+     "swaps": 235,
+     "filed": 0.953
+    },
+    {
+     "month": "2012-11",
+     "t": 2012.833,
+     "swaps": 198,
+     "filed": 0.99
+    },
+    {
+     "month": "2012-12",
+     "t": 2012.917,
+     "swaps": 227,
+     "filed": 0.974
+    },
+    {
+     "month": "2013-01",
+     "t": 2013.0,
+     "swaps": 212,
+     "filed": 0.986
+    },
+    {
+     "month": "2013-07",
+     "t": 2013.5,
+     "swaps": 302,
+     "filed": 0.983
+    },
+    {
+     "month": "2014-01",
+     "t": 2014.0,
+     "swaps": 242,
+     "filed": 1.0
+    },
+    {
+     "month": "2014-07",
+     "t": 2014.5,
+     "swaps": 323,
+     "filed": 0.988
+    },
+    {
+     "month": "2015-01",
+     "t": 2015.0,
+     "swaps": 186,
+     "filed": 0.995
+    },
+    {
+     "month": "2015-07",
+     "t": 2015.5,
+     "swaps": 375,
+     "filed": 0.992
+    },
+    {
+     "month": "2016-01",
+     "t": 2016.0,
+     "swaps": 361,
+     "filed": 0.992
+    },
+    {
+     "month": "2016-07",
+     "t": 2016.5,
+     "swaps": 645,
+     "filed": 0.983
+    },
+    {
+     "month": "2017-01",
+     "t": 2017.0,
+     "swaps": 315,
+     "filed": 0.971
+    },
+    {
+     "month": "2017-07",
+     "t": 2017.5,
+     "swaps": 587,
+     "filed": 0.991
+    },
+    {
+     "month": "2018-01",
+     "t": 2018.0,
+     "swaps": 259,
+     "filed": 0.985
+    },
+    {
+     "month": "2018-07",
+     "t": 2018.5,
+     "swaps": 695,
+     "filed": 0.993
+    },
+    {
+     "month": "2019-01",
+     "t": 2019.0,
+     "swaps": 321,
+     "filed": 0.984
+    },
+    {
+     "month": "2019-07",
+     "t": 2019.5,
+     "swaps": 850,
+     "filed": 0.998
+    },
+    {
+     "month": "2020-01",
+     "t": 2020.0,
+     "swaps": 519,
+     "filed": 1.0
+    },
+    {
+     "month": "2021-01",
+     "t": 2021.0,
+     "swaps": 42,
+     "filed": 1.0
+    },
+    {
+     "month": "2021-07",
+     "t": 2021.5,
+     "swaps": 317,
+     "filed": 1.0
+    },
+    {
+     "month": "2022-01",
+     "t": 2022.0,
+     "swaps": 200,
+     "filed": 0.995
+    },
+    {
+     "month": "2022-07",
+     "t": 2022.5,
+     "swaps": 665,
+     "filed": 0.998
+    },
+    {
+     "month": "2023-01",
+     "t": 2023.0,
+     "swaps": 450,
+     "filed": 1.0
+    },
+    {
+     "month": "2023-07",
+     "t": 2023.5,
+     "swaps": 991,
+     "filed": 0.998
+    },
+    {
+     "month": "2024-01",
+     "t": 2024.0,
+     "swaps": 750,
+     "filed": 0.999
+    },
+    {
+     "month": "2024-07",
+     "t": 2024.5,
+     "swaps": 978,
+     "filed": 0.999
+    },
+    {
+     "month": "2024-10",
+     "t": 2024.75,
+     "swaps": 676,
+     "filed": 1.0
+    },
+    {
+     "month": "2024-11",
+     "t": 2024.833,
+     "swaps": 504,
+     "filed": 1.0
+    },
+    {
+     "month": "2024-12",
+     "t": 2024.917,
+     "swaps": 540,
+     "filed": 0.998
+    },
+    {
+     "month": "2025-01",
+     "t": 2025.0,
+     "swaps": 459,
+     "filed": 0.989
+    },
+    {
+     "month": "2025-04",
+     "t": 2025.25,
+     "swaps": 486,
+     "filed": 1.0
+    },
+    {
+     "month": "2025-07",
+     "t": 2025.5,
+     "swaps": 851,
+     "filed": 0.996
+    },
+    {
+     "month": "2025-10",
+     "t": 2025.75,
+     "swaps": 471,
+     "filed": 1.0
+    },
+    {
+     "month": "2026-01",
+     "t": 2026.0,
+     "swaps": 509,
+     "filed": 0.998
+    },
+    {
+     "month": "2026-04",
+     "t": 2026.25,
+     "swaps": 506,
+     "filed": 1.0
+    },
+    {
+     "month": "2026-07",
+     "t": 2026.5,
+     "swaps": 852,
+     "filed": 0.996
+    }
+   ],
+   "examples": [
+    {
+     "date": "2024-10-20",
+     "tail": "N57870",
+     "inbound": "2104 DCA-DEN",
+     "dueIn": "18:14",
+     "arrivalDelay": -32,
+     "outbound": "1156 DEN-ORD",
+     "dueOut": "16:25",
+     "departureDelay": 139,
+     "minutes": {
+      "lateAircraft": 132,
+      "airline": 0,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-01-27",
+     "tail": "N73276",
+     "inbound": "315 FLL-IAD",
+     "dueIn": "14:49",
+     "arrivalDelay": -4,
+     "outbound": "1911 IAD-MCO",
+     "dueOut": "14:14",
+     "departureDelay": 72,
+     "minutes": {
+      "lateAircraft": 50,
+      "airline": 0,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-04-16",
+     "tail": "N36472",
+     "inbound": "2238 ORD-EWR",
+     "dueIn": "16:12",
+     "arrivalDelay": -19,
+     "outbound": "1951 EWR-RSW",
+     "dueOut": "15:58",
+     "departureDelay": 48,
+     "minutes": {
+      "lateAircraft": 20,
+      "airline": 0,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-04-19",
+     "tail": "N37456",
+     "inbound": "2667 LAX-IAD",
+     "dueIn": "18:28",
+     "arrivalDelay": -25,
+     "outbound": "1458 IAD-AUS",
+     "dueOut": "17:49",
+     "departureDelay": 62,
+     "minutes": {
+      "lateAircraft": 50,
+      "airline": 0,
+      "airSystem": 0,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2025-10-07",
+     "tail": "N78285",
+     "inbound": "2360 LGA-ORD",
+     "dueIn": "15:57",
+     "arrivalDelay": 0,
+     "outbound": "2430 ORD-BNA",
+     "dueOut": "14:12",
+     "departureDelay": 215,
+     "minutes": {
+      "lateAircraft": 156,
+      "airline": 59,
+      "airSystem": 1,
+      "weather": 0
+     }
+    },
+    {
+     "date": "2026-07-20",
+     "tail": "N848UA",
+     "inbound": "439 AUS-DEN",
+     "dueIn": "20:00",
+     "arrivalDelay": -22,
+     "outbound": "1322 DEN-BFL",
+     "dueOut": "19:15",
+     "departureDelay": 73,
+     "minutes": {
+      "lateAircraft": 57,
+      "airline": 6,
+      "airSystem": 0,
+      "weather": 0
+     }
+    }
+   ]
+  }
+ ],
+ "brands": [
+  {
+   "operator": "Republic",
+   "brand": "American",
+   "flights": 440,
+   "filed": 0.9773
+  },
+  {
+   "operator": "Republic",
+   "brand": "Delta",
+   "flights": 352,
+   "filed": 0.0
+  },
+  {
+   "operator": "Republic",
+   "brand": "United",
+   "flights": 94,
+   "filed": 0.9787
+  },
+  {
+   "operator": "SkyWest",
+   "brand": "American",
+   "flights": 1347,
+   "filed": 0.366
+  },
+  {
+   "operator": "SkyWest",
+   "brand": "Delta",
+   "flights": 1268,
+   "filed": 0.0
+  },
+  {
+   "operator": "SkyWest",
+   "brand": "United",
+   "flights": 2316,
+   "filed": 0.4085
+  }
+ ]
+}

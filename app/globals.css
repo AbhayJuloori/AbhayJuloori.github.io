@@ -3,6 +3,7 @@
 @import "../styles/previews.css";
 @import "../styles/case-study.css";
 @import "../styles/signal.css";
+@import "../styles/investigations.css";
 
 :root {
   --canvas: #0e1217;

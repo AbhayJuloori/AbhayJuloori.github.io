@@ -1,0 +1,567 @@
+/* Investigations: findings from public data. Reuses the case-study reading layout. */
+
+.investigation-list,
+.share-bars,
+.swap-gap ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.investigation-list a {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr) minmax(240px, 0.5fr) auto;
+  gap: 1.5rem;
+  padding: 2.2rem 0;
+  border-top: 1px solid var(--ink-soft);
+  border-bottom: 1px solid var(--line);
+  text-decoration: none;
+}
+
+.investigation-list h2 {
+  margin: 0;
+  font-size: clamp(1.8rem, 3.4vw, 3.2rem);
+  font-weight: 540;
+  letter-spacing: -0.05em;
+  line-height: 1;
+  text-wrap: balance;
+}
+
+.investigation-list a > div > p {
+  max-width: 54ch;
+  margin: 1.1rem 0 0;
+  color: var(--ink-soft);
+}
+
+.investigation-list dl {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+}
+
+.investigation-list dl > div {
+  display: flex;
+  flex-direction: column-reverse;
+}
+
+.investigation-list dd {
+  margin: 0;
+  font-size: 2.2rem;
+  font-weight: 560;
+  letter-spacing: -0.05em;
+  line-height: 1.1;
+}
+
+.investigation-list dt {
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.investigation-list__arrow {
+  color: var(--signal);
+  font-size: 1.6rem;
+  transition: transform 220ms ease;
+}
+
+.investigation-list a:hover h2,
+.investigation-list a:focus-visible h2 {
+  color: var(--signal);
+}
+
+.investigation-list a:hover .investigation-list__arrow {
+  transform: translateX(0.4rem);
+}
+
+.investigation .case-study__header h1 {
+  max-width: 13ch;
+  line-height: 1;
+}
+
+.investigation .case-study__headline {
+  max-width: 48ch;
+}
+
+.investigation .case-study__body article > div {
+  min-width: 0;
+}
+
+.investigation .case-study__body h3 {
+  margin: 2.4rem 0 0.9rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.investigation .case-study__body p a,
+.investigation__steps a {
+  text-decoration-color: var(--case-accent);
+  text-underline-offset: 0.2em;
+}
+
+.investigation .case-study__body article p.investigation__note {
+  margin: 1rem 0 1.6rem;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.investigation__steps {
+  display: grid;
+  gap: 0.8rem;
+  max-width: 66ch;
+  margin: 0 0 1.6rem;
+  padding-left: 1.3rem;
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+
+.investigation__steps li::marker {
+  color: var(--case-accent);
+}
+
+.investigation__steps strong {
+  color: var(--ink);
+}
+
+/* Hero: a truly late plane against a swapped plane */
+
+.swap-gap {
+  margin: 4rem 0 0;
+  padding: 2rem 0 0;
+  border-top: 2px solid var(--case-accent);
+}
+
+.swap-gap figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.8rem;
+  align-items: center;
+  margin-bottom: 1.6rem;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.swap-gap figcaption strong {
+  width: 100%;
+  color: var(--ink);
+  font-size: 1.05rem;
+}
+
+.swap-gap__key {
+  display: inline-flex;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.swap-gap__dot {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--canvas);
+  border-radius: 50%;
+  background: var(--case-accent);
+}
+
+.swap-gap__dot--late {
+  background: var(--trace);
+}
+
+.swap-gap li,
+.swap-gap__axis {
+  display: grid;
+  grid-template-columns: 156px minmax(0, 1fr) 120px;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.swap-gap li {
+  min-height: 58px;
+}
+
+.swap-gap__name {
+  font-size: 1.15rem;
+  font-weight: 560;
+}
+
+.swap-gap__track {
+  position: relative;
+  height: 100%;
+  background: linear-gradient(var(--line), var(--line)) 0 50% / 100% 1px no-repeat;
+}
+
+.swap-gap__track .swap-gap__dot,
+.swap-gap__line {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.swap-gap__line {
+  height: 4px;
+  background: var(--case-accent);
+  opacity: 0.4;
+  transform: translateY(-50%);
+}
+
+.swap-gap__values {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  align-items: baseline;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.swap-gap__values > span {
+  color: #9db6d2;
+}
+
+.swap-gap__values strong {
+  font-size: 1.15rem;
+}
+
+.swap-gap__axis {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.4rem calc(120px + 1.5rem) 0 calc(156px + 1.5rem);
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.7rem;
+}
+
+/* Two flights side by side */
+
+.swap-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 1.8rem 0;
+}
+
+.swap-pair dl {
+  margin: 0;
+  border-top: 1px solid var(--ink-soft);
+}
+
+.swap-pair dl > div {
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.swap-pair dt {
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.swap-pair dd {
+  margin: 0.15rem 0 0;
+}
+
+.swap-pair .swap-pair__title {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.swap-pair__title dt {
+  color: var(--ink);
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.swap-pair__title dd {
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.swap-pair__filed dd {
+  color: var(--case-accent);
+  font-weight: 600;
+}
+
+/* Bars */
+
+.share-bars {
+  display: grid;
+  gap: 0.9rem;
+  max-width: 900px;
+  margin-bottom: 1.6rem;
+}
+
+.share-bar {
+  display: grid;
+  grid-template-columns: minmax(0, 300px) minmax(0, 1fr) 5rem;
+  gap: 1rem;
+  align-items: center;
+}
+
+.share-bar__label small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.share-bar__plot {
+  height: 18px;
+  border-left: 1px solid var(--line-dark);
+  background: color-mix(in srgb, var(--line) 55%, transparent);
+}
+
+.share-bar__fill {
+  display: block;
+  height: 100%;
+  border-radius: 0 4px 4px 0;
+  background: var(--case-accent);
+}
+
+.share-bar--quiet .share-bar__fill {
+  background: var(--trace);
+}
+
+.share-bar strong {
+  font-variant-numeric: tabular-nums;
+}
+
+.brand-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 3rem;
+  max-width: 1000px;
+}
+
+.brand-groups .share-bar {
+  grid-template-columns: 150px minmax(0, 1fr) 3rem;
+}
+
+/* Picker */
+
+.airline-picker__select {
+  display: inline-grid;
+  gap: 0.45rem;
+}
+
+.airline-picker__select span {
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+}
+
+.airline-picker__select select {
+  min-width: 240px;
+  min-height: 46px;
+  padding: 0 0.9rem;
+  border: 1px solid var(--line-dark);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.airline-picker__select select:focus-visible,
+.data-table:focus-visible,
+.airline-picker summary:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.airline-picker details {
+  margin-top: 1rem;
+}
+
+.airline-picker summary {
+  width: fit-content;
+  padding: 0.4rem 0;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+
+.data-table {
+  max-height: 420px;
+  overflow: auto;
+}
+
+.data-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.data-table th,
+.data-table td {
+  padding: 0.6rem 1.1rem 0.6rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.data-table th {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+/* History */
+
+.history-chart {
+  max-width: 900px;
+  margin: 0;
+}
+
+.history-chart figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1rem;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.history-chart figcaption span {
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.history-chart__frame {
+  display: grid;
+  grid-template-columns: 2.6rem minmax(0, 1fr);
+}
+
+.history-chart__y {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: -0.6em 0;
+}
+
+.history-chart__y,
+.history-chart__x {
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  line-height: 1.2;
+}
+
+.history-chart__plot {
+  position: relative;
+  height: 230px;
+  cursor: crosshair;
+  touch-action: pan-y;
+}
+
+.history-chart--compact .history-chart__plot {
+  height: 170px;
+}
+
+.history-chart__plot svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.history-chart__plot line,
+.history-chart__plot polyline {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.history-chart__plot polyline {
+  stroke: var(--case-accent);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.history-chart__cursor {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--canvas);
+  border-radius: 50%;
+  background: var(--case-accent);
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+}
+
+.history-chart__x {
+  position: relative;
+  grid-column: 2;
+  height: 1.4rem;
+  margin-top: 0.6rem;
+}
+
+.history-chart__x span {
+  position: absolute;
+  transform: translateX(-50%);
+}
+
+.history-trio {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+@media (max-width: 1100px) {
+  .investigation-list a {
+    grid-template-columns: minmax(0, 1fr) minmax(200px, 0.5fr);
+  }
+
+  .investigation-list .eyebrow {
+    grid-column: 1 / -1;
+  }
+
+  .investigation-list__arrow {
+    display: none;
+  }
+
+  .history-trio,
+  .brand-groups {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .investigation-list a,
+  .swap-pair {
+    grid-template-columns: 1fr;
+  }
+
+  .swap-gap li {
+    grid-template-columns: 1fr auto;
+    gap: 0.2rem 1rem;
+    padding: 0.7rem 0;
+  }
+
+  .swap-gap__track {
+    grid-row: 2;
+    grid-column: 1 / -1;
+    height: 26px;
+  }
+
+  .swap-gap__values {
+    min-width: 7rem;
+  }
+
+  .swap-gap__axis {
+    margin-inline: 0;
+  }
+
+  .share-bar,
+  .brand-groups .share-bar {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.35rem 1rem;
+  }
+
+  .share-bar__plot {
+    grid-row: 2;
+    grid-column: 1 / -1;
+  }
+
+  .airline-picker__select,
+  .airline-picker__select select {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .investigation-list__arrow {
+    transition: none;
+  }
+}
