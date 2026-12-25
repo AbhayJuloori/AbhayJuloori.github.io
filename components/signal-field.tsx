@@ -401,7 +401,7 @@ export function SignalField() {
             <p>
               Models, pipelines, and the tools people use to act on them.{" "}
               <Link className="signal-hero__proof" href="/open-source/">
-                Four pull requests merged into darts
+                Ten pull requests merged into darts
               </Link>
               , the time-series forecasting library.
             </p>
