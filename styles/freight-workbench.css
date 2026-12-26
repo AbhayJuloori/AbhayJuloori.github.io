@@ -102,17 +102,18 @@
 .fw-primer__steps strong { font-size: .95rem; }
 .fw-primer__steps p { margin: .25rem 0 0; color: var(--fw-muted); font-size: .78rem; line-height: 1.45; }
 
-.fw-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 10px; }
+.fw-grid { display: grid; grid-template-columns: repeat(12, 1fr); grid-template-rows: auto auto 1fr; gap: 10px; }
 .fw-panel { min-width: 0; border: 1px solid var(--fw-line); background: rgba(21,27,30,.96); }
 .fw-network { grid-column: 1 / 8; padding: 1rem; }
 .fw-queue { grid-column: 8 / 13; padding: 1rem 0 0; }
-.fw-investigation { grid-column: 1 / 9; padding: clamp(1rem, 2vw, 1.6rem); }
+.fw-investigation { grid-column: 1 / 9; grid-row: 2 / span 2; padding: clamp(1rem, 2vw, 1.6rem); }
 .fw-sensitivity { grid-column: 9 / 13; padding: 1.2rem; align-self: start; }
-.fw-decision { grid-column: 9 / 13; padding: 1.2rem; align-self: start; }
+.fw-decision { position: sticky; top: 16px; grid-column: 9 / 13; padding: 1.2rem; align-self: start; }
 
 .fw-panel__head { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: .75rem; }
 .fw-panel__head h2, .fw-investigation h2, .fw-sensitivity h2, .fw-decision h2 { margin: .2rem 0 0; font-size: 1.15rem; font-weight: 550; letter-spacing: -.02em; }
-.fw-panel__head > span { color: var(--fw-muted); font-family: var(--mono); font-size: .67rem; }
+.fw-queue .fw-panel__head { padding-inline: 1rem; }
+.fw-panel__head > span { flex: none; white-space: nowrap; color: var(--fw-muted); font-family: var(--mono); font-size: .67rem; }
 .fw-panel__help { max-width: 510px; margin: .45rem 0 0; color: var(--fw-muted); font-size: .72rem; line-height: 1.45; }
 
 .fw-network svg { width: 100%; max-height: 390px; overflow: visible; }
@@ -253,10 +254,10 @@
   .fw-primer { grid-template-columns: 1fr; }
   .fw-network { grid-column: 1 / 8; }
   .fw-queue { grid-column: 8 / 13; }
-  .fw-investigation { grid-column: 1 / 13; }
+  .fw-investigation { grid-column: 1 / 13; grid-row: auto; }
   .fw-sensitivity { grid-column: 1 / 7; }
-  .fw-decision { grid-column: 7 / 13; }
-  .freight-case-study > nav { position: static; float: none; display: flex; width: auto; margin-bottom: 2rem; overflow: auto; }
+  .fw-decision { position: static; grid-column: 7 / 13; }
+  .freight-case-study > nav { position: static; float: none; display: flex; width: auto; gap: 1.4rem; margin-bottom: 2rem; overflow: auto; }
   .freight-case-study__body { margin-left: 0; }
 }
 
@@ -277,7 +278,6 @@
   .fw-grid[data-mobile-step="investigation"] .fw-investigation,
   .fw-grid[data-mobile-step="investigation"] .fw-sensitivity,
   .fw-grid[data-mobile-step="decision"] .fw-decision { display: block; margin-bottom: 10px; }
-  .fw-network svg { min-height: 300px; }
   .fw-network__summary { grid-template-columns: 1fr; }
   .fw-network__summary span:last-child { text-align: left; }
   .fw-queue__list { max-height: none; }

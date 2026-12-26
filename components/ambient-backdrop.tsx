@@ -406,7 +406,7 @@ export function AmbientBackdrop() {
         lossAverage = lossAverage * 0.97 + loss * 0.03;
         if (tick % 15 === 0) {
           const arrow = lossAverage <= previous ? "↓" : "↑";
-          const text = `descent · loss ${lossAverage.toFixed(3)} ${arrow} · step ${tick.toLocaleString("en-US")}`;
+          const text = `loss ${lossAverage.toFixed(3)} ${arrow} · step ${tick.toLocaleString("en-US")}`;
           if (text !== lastLoss) {
             readout.textContent = text;
             lastLoss = text;

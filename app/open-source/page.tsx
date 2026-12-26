@@ -4,7 +4,7 @@ import { PageFrame } from "@/components/page-frame";
 import { SectionHeading } from "@/components/section-heading";
 
 export const metadata: Metadata = {
-  title: "Open source — Abhay Juloori",
+  title: "Open source | Abhay Juloori",
   description: "Fixes and features merged into darts, bug reports in scikit-survival and statsforecast, and the open problems in Catanator.",
 };
 

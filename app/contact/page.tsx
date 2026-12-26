@@ -3,7 +3,7 @@ import { ContactComposer } from "@/components/contact-composer";
 import { PageFrame } from "@/components/page-frame";
 
 export const metadata: Metadata = {
-  title: "Contact — Abhay Juloori",
+  title: "Contact | Abhay Juloori",
   description: "Email Abhay Juloori about a role, an open-source question, or a problem in one of his repositories.",
 };
 

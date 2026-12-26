@@ -22,6 +22,7 @@
 
 .page-intro h1 {
   max-width: 16ch;
+  text-wrap: balance;
   margin: 0;
   font-size: clamp(2.8rem, 6vw, 6.4rem);
   font-weight: 520;
@@ -181,13 +182,6 @@
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   gap: clamp(2rem, 5vw, 5rem);
-}
-
-.oss-maintained h3 {
-  margin: 0.8rem 0 0;
-  font-size: clamp(2rem, 3.4vw, 3.2rem);
-  font-weight: 520;
-  letter-spacing: -0.05em;
 }
 
 .oss-maintained__copy > p:not(.eyebrow) {
@@ -458,4 +452,13 @@
   .site-brand span {
     display: none;
   }
+}
+
+.not-found {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  align-content: flex-start;
+  align-items: flex-start;
+  min-height: calc(100vh - 380px);
 }

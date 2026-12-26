@@ -466,14 +466,6 @@
   animation: build-pulse 2.4s ease-in-out infinite;
 }
 
-.build-log__header h3 {
-  margin: 0;
-  font-size: clamp(1.6rem, 2.8vw, 2.4rem);
-  font-weight: 560;
-  letter-spacing: -0.045em;
-  line-height: 1;
-}
-
 .build-log__header p,
 .build-log__headline p,
 .build-log li,
@@ -529,7 +521,7 @@
   border-left: 1px solid var(--line);
 }
 
-.build-log h4 {
+.build-log h3 {
   margin: 0 0 1rem;
   color: var(--muted);
   font-family: var(--mono);
@@ -823,6 +815,9 @@
     padding: 0.5rem 0;
     border: 0;
     background: transparent;
+    color: inherit;
+    font-size: inherit;
+    text-transform: inherit;
     font-family: var(--mono);
   }
 
@@ -880,7 +875,20 @@
 
 
   .secondary-item {
-    grid-template-columns: 70px 1fr auto;
+    grid-template-columns: 84px 1fr auto;
+    gap: 0.5rem 1.1rem;
+    align-items: start;
+  }
+
+  .secondary-item span {
+    grid-row: 1 / span 2;
+    padding-top: 0.3rem;
+  }
+
+  .secondary-item small {
+    grid-row: 1;
+    grid-column: 3;
+    padding-top: 0.3rem;
   }
 
   .secondary-item p {
