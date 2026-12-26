@@ -53,6 +53,17 @@ export function dateLabel(date: string) {
   return `${months[Number(month) - 1]} ${Number(day)}, ${year}`;
 }
 
+/** "17:32" as minutes after midnight, and back again as "5:32 pm". */
+export function toMinutes(time: string) {
+  const [hours, minutes] = time.split(":").map(Number);
+  return hours * 60 + minutes;
+}
+
+export function clockLabel(minutes: number) {
+  const hours = Math.floor(minutes / 60);
+  return `${hours % 12 || 12}:${String(minutes % 60).padStart(2, "0")} ${hours < 12 ? "am" : "pm"}`;
+}
+
 export function minutesLabel(minutes: Minutes) {
   const parts: [string, number][] = [
     ["late aircraft", minutes.lateAircraft],

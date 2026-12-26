@@ -84,6 +84,7 @@ export default async function ProjectEntryPage({
           <div className="project-entry-page__links">
             <a href={project.repositoryUrl} target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
             {project.demoUrl ? <a href={project.demoUrl} target="_blank" rel="noreferrer">Open live system <span aria-hidden="true">↗</span></a> : null}
+            {project.storyUrl ? <Link href={project.storyUrl}>Read the story <span aria-hidden="true">→</span></Link> : null}
           </div>
         </div>
         {project.evidence ? (

@@ -1,41 +1,35 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageFrame } from "@/components/page-frame";
 import { investigations } from "@/lib/investigations";
 
 export const metadata: Metadata = {
-  title: "Investigations — Abhay Juloori",
-  description: "Questions about public data, answered from the records, with the checks and the limits shown.",
+  title: "Investigations | Abhay Juloori",
+  description: "How I worked something out: the question, what I tried, where I was wrong, and what I found.",
 };
 
 export default function InvestigationsPage() {
   return (
-    <PageFrame
-      eyebrow="Investigations"
-      title="What public records show when you check them."
-      note="Each one starts with the finding, then shows the evidence, how it was checked and what it cannot tell you."
-    >
-      <section className="section-block section-block--flush shell" aria-label="All investigations">
-        <ul className="investigation-list">
-          {investigations.map((item) => (
-            <li key={item.href}>
-              <Link href={item.href}>
-                <p className="eyebrow">{item.topic} / {item.date}</p>
-                <div>
-                  <h2>{item.title}</h2>
-                  <p>{item.finding}</p>
-                </div>
-                <dl>
-                  {item.numbers.map((number) => (
-                    <div key={number.label}><dt>{number.label}</dt><dd>{number.value}</dd></div>
-                  ))}
-                </dl>
-                <span className="investigation-list__arrow" aria-hidden="true">→</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
-    </PageFrame>
+    <>
+      <header className="story-head story-head--index">
+        <div className="shell">
+          <h1>Investigations</h1>
+          <p className="story-head__answer">
+            How I worked something out: the question, what I tried, where I was wrong, and what I found.
+          </p>
+        </div>
+      </header>
+      <ol className="contents shell">
+        {investigations.map((item) => (
+          <li key={item.href}>
+            <Link href={item.href}>
+              <h2>{item.question}</h2>
+              <p className="contents__answer">{item.answer}</p>
+              <span className="contents__leader" aria-hidden="true" />
+              <p className="contents__number"><strong>{item.number.value}</strong> {item.number.label}</p>
+            </Link>
+          </li>
+        ))}
+      </ol>
+    </>
   );
 }
