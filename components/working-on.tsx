@@ -7,7 +7,6 @@ export function WorkingOn() {
       <article className="build-log">
         <header className="build-log__header">
           <span className="build-log__status"><i aria-hidden="true" />{currentBuild.status}</span>
-          <h3>{currentBuild.title}</h3>
           <p>{currentBuild.premise}</p>
         </header>
 
@@ -21,11 +20,11 @@ export function WorkingOn() {
 
         <div className="build-log__columns">
           <section aria-labelledby="build-built">
-            <h4 id="build-built">Built so far</h4>
+            <h3 id="build-built">Built so far</h3>
             <ul>{currentBuild.built.map((item) => <li key={item}>{item}</li>)}</ul>
           </section>
           <section aria-labelledby="build-stuck">
-            <h4 id="build-stuck">Where it is stuck</h4>
+            <h3 id="build-stuck">Where it is stuck</h3>
             <ul>{currentBuild.stuck.map((item) => <li key={item}>{item}</li>)}</ul>
           </section>
         </div>

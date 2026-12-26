@@ -8,6 +8,7 @@ type Item = { id: string; label: string };
 export function CaseStudyNav({ items }: { items: readonly Item[] }) {
   const [active, setActive] = useState<string | null>(null);
   const bar = useRef<HTMLSpanElement>(null);
+  const nav = useRef<HTMLElement>(null);
 
   useEffect(() => {
     const sections = items.map((item) => document.getElementById(item.id)).filter((el): el is HTMLElement => !!el);
@@ -39,9 +40,15 @@ export function CaseStudyNav({ items }: { items: readonly Item[] }) {
     };
   }, [items]);
 
+  // On a phone the row is wider than the screen, so bring the current section into view.
+  useEffect(() => {
+    const link = nav.current?.querySelector<HTMLElement>("[aria-current]");
+    if (link) nav.current!.scrollTo({ left: link.offsetLeft - nav.current!.clientWidth / 3, behavior: "auto" });
+  }, [active]);
+
   return (
     <div className="case-study__navbar">
-      <nav className="case-study__nav" aria-label="Case study sections">
+      <nav ref={nav} className="case-study__nav" aria-label="Case study sections">
         {items.map((item, index) => (
           <a key={item.id} href={`#${item.id}`} aria-current={active === item.id ? "location" : undefined}>
             <span>{String(index + 1).padStart(2, "0")}</span>

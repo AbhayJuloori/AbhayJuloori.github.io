@@ -18,7 +18,7 @@ function RetailStill() {
         <line x1="408" y1="92" x2="408" y2="340" stroke="#b7ae9b" strokeDasharray="4 6" />
         <text x="58" y="84" fill="currentColor" fontSize="11">HISTORICAL DEMAND</text>
         <text x="438" y="84" fill="currentColor" fontSize="11">FORECAST</text>
-        <rect className="retail-reorder" x="470" y="300" width="150" height="58" />
+        <rect className="retail-reorder" x="470" y="300" width="194" height="58" />
         <text x="488" y="324" fill="#fff" fontSize="9">BACKTEST WRMSSE · NAÏVE 1.109</text>
         <text x="488" y="344" fill="#fff" fontSize="14">0.829</text>
       </svg>

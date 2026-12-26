@@ -51,13 +51,9 @@ export function WorkReel() {
                   ))}
                 </dl>
               ) : null}
-              {study ? (
-                <p className="chapter__premise chapter__built" data-reveal>
-                  <span className="eyebrow">What I built</span> {project.contribution}
-                </p>
-              ) : (
-                <p className="chapter__premise" data-reveal>{project.contribution}</p>
-              )}
+              <p className="chapter__premise chapter__built" data-reveal>
+                <span className="eyebrow">What I built</span> {project.contribution}
+              </p>
             </div>
           </article>
         );

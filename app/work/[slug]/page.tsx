@@ -22,7 +22,7 @@ export async function generateMetadata({
   if (!isProjectSlug(slug)) return {};
   const project = getProject(slug);
   return {
-    title: `${project.title} — Abhay Juloori`,
+    title: `${project.title} | Abhay Juloori`,
     description: project.premise,
   };
 }

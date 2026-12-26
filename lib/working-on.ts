@@ -21,5 +21,5 @@ export const currentBuild = {
     "Simulator strength is not ranked strength. The bot is not connected to live Colonist games, and what a real player can see has not been fully modelled.",
   ],
   next: "Testing whether the choice between maritime trades—which build each trade unlocks—changes outcomes. The selection gate passed on 32 of 32 roots; the outcome pilot is frozen and ready to run.",
-  stats: "≈27.5k lines of Python · 175 test files · 463 commits",
+  stats: "About 27.5k lines of Python · 175 test files · 463 commits",
 } as const;

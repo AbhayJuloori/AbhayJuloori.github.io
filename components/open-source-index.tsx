@@ -59,7 +59,6 @@ export function MaintainedProject() {
     <div className="oss-maintained">
       <div className="oss-maintained__copy">
         <p className="eyebrow">{maintained.repo}</p>
-        <h3>{maintained.title}</h3>
         <p>{maintained.summary}</p>
         <div className="oss-maintained__actions">
           <a className="text-action" href={maintained.url} target="_blank" rel="noreferrer">Open the repository <span aria-hidden="true">↗</span></a>

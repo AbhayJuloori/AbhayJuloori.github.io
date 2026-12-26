@@ -91,16 +91,15 @@ html body {
 }
 
 .descent-readout:empty,
-html:not(.motion) .descent-readout {
+html:not(.motion) .descent-readout,
+html:not(:has(.signal-hero)) .descent-readout {
   display: none;
 }
 
-@media (max-width: 720px) {
+/* It sits in the home page's empty left column. Other pages and narrower screens put text there. */
+@media (max-width: 1100px) {
   .descent-readout {
-    left: 50%;
-    bottom: 14px;
-    font-size: 0.56rem;
-    transform: translateX(-50%);
+    display: none;
   }
 }
 
@@ -128,7 +127,7 @@ html:not(.motion) .descent-readout {
 /* ---------- Header ---------- */
 
 .site-header {
-  background: color-mix(in srgb, var(--canvas) 72%, transparent);
+  background: color-mix(in srgb, var(--canvas) 97%, transparent);
   border-bottom-color: color-mix(in srgb, var(--line) 80%, transparent);
 }
 
@@ -630,6 +629,7 @@ html:not(.motion) .descent-readout {
 }
 
 .reel-more strong {
+  text-wrap: balance;
   font-size: clamp(1.4rem, 2.6vw, 2.4rem);
   font-weight: 520;
   letter-spacing: -0.04em;
@@ -735,6 +735,10 @@ html:not(.motion) .descent-readout {
 /* ---------- Footer ---------- */
 
 .contact-footer {
+  /* Above the fixed corner labels, so they never hide the footer's own text. Sticky keeps it at the bottom of short pages. */
+  position: sticky;
+  top: 100vh;
+  z-index: 81;
   border-top: 1px solid var(--line);
   background: #0a0d11;
   color: var(--ink);
@@ -742,6 +746,7 @@ html:not(.motion) .descent-readout {
 
 .contact-footer h2 {
   max-width: 22ch;
+  text-wrap: balance;
   font-size: clamp(1.7rem, 2.8vw, 2.6rem);
   font-weight: 500;
   letter-spacing: -0.035em;
@@ -813,7 +818,7 @@ html:not(.motion) .descent-readout {
 }
 
 .contact-footer--compact {
-  background: transparent;
+  background: var(--canvas);
   color: var(--muted);
 }
 
@@ -1093,7 +1098,7 @@ html:not(.motion) .signal-hero__controls {
 }
 
 .project-entry-page__results > div:first-child dd {
-  color: var(--signal);
+  color: var(--case-accent);
 }
 
 @media (max-width: 760px) {

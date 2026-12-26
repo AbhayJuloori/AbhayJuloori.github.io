@@ -361,6 +361,7 @@
 .project-entry-page__body > .eyebrow {
   color: var(--case-accent);
 }
+.project-entry-page__body > .eyebrow { font-size: 0.69rem; }
 .case-study__stats dl {
   border-top-color: var(--case-accent);
 }
@@ -599,7 +600,7 @@ body:has(.case-study, .project-entry-page, .freight-project-page) .ambient__lens
   font-size: clamp(4rem, 12vw, 10rem);
   font-weight: 540;
   letter-spacing: -0.06em;
-  line-height: 0.85;
+  line-height: 1.05;
 }
 .project-entry-page__lead p:not(.eyebrow) {
   grid-column: 2;

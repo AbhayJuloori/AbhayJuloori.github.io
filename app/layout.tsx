@@ -35,7 +35,7 @@ const description =
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://abhayjuloori.github.io"),
-  title: "Abhay Juloori — Applied Data Scientist",
+  title: "Abhay Juloori | Applied Data Scientist",
   description,
   // Social titles and descriptions are left out so each page's own metadata fills them in.
   alternates: { canonical: "./" },

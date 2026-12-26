@@ -378,8 +378,16 @@ html:has(.daylight) {
 
 .data-table {
   max-width: 100%;
-  max-height: 460px;
   overflow: auto;
+  /* A shadow on the right edge while there are more columns to scroll to. */
+  background:
+    linear-gradient(to left, var(--inset) 40%, transparent) right / 3rem 100% no-repeat local,
+    linear-gradient(to left, rgb(18 33 43 / 0.28), transparent) right / 0.9rem 100% no-repeat scroll;
+}
+
+/* Only the long tables behind "Show the numbers" scroll up and down. */
+details .data-table {
+  max-height: 460px;
 }
 
 .data-table table {
@@ -1458,6 +1466,8 @@ html:has(.daylight) {
 }
 
 .airline-picker .data-table :is(th, td) {
+  min-width: 0;
+  padding-right: 0.9rem;
   white-space: nowrap;
 }
 
@@ -1703,7 +1713,24 @@ html:has(.daylight) {
   }
 
   .spot__side {
-    min-height: 25rem;
+    min-height: 0;
+  }
+
+  /* Columns you scroll to are wide enough to stay on one line, so the rows stay short. */
+  .data-table :is(th, td) {
+    min-width: 5.2rem;
+  }
+
+  .data-table :is(th, td):first-child {
+    min-width: 8.5rem;
+  }
+
+  .data-table :is(th, td):nth-child(n + 4) {
+    min-width: 9.5rem;
+  }
+
+  .airline-picker .data-table :is(th, td) {
+    min-width: 0;
   }
 
   .trail__row {

@@ -5,7 +5,7 @@ import { SectionHeading } from "@/components/section-heading";
 import { WorkingOn } from "@/components/working-on";
 
 export const metadata: Metadata = {
-  title: "Projects — Abhay Juloori",
+  title: "Projects | Abhay Juloori",
   description: "What Abhay Juloori is building now, plus earlier case studies and smaller systems.",
 };
 
