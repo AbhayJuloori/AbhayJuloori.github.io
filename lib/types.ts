@@ -35,6 +35,8 @@ export type ProjectSummary = {
   status: string;
   repositoryUrl: string;
   demoUrl?: string;
+  /** The story of how the project went, under /investigations/. */
+  storyUrl?: string;
   /** Illustrated preview; pages without one open on their headline result instead. */
   preview?: PreviewKey;
   palette: ProjectPalette;

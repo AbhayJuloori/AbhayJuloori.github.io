@@ -19,7 +19,7 @@ export function AirlinePicker() {
         </select>
       </label>
 
-      <h3>How often {name} filed “late arriving aircraft”</h3>
+      <h4>How often {name} filed “late arriving aircraft”</h4>
       <ul className="share-bars">
         {late ? <ShareBar label="Its plane arrived 30+ minutes late" flights={late.flights} share={late.filed} quiet /> : null}
         <ShareBar label="A different, on-time plane was swapped in" flights={swapped.flights} share={swapped.filed} />
@@ -33,8 +33,7 @@ export function AirlinePicker() {
 
       {history.length > 3 ? (
         <>
-          <h3>Swaps filed as “late arriving aircraft” over time</h3>
-          <HistoryChart key={name} name={name} points={history} />
+          <HistoryChart key={name} title="Swaps filed as “late arriving aircraft” since 2003" series={[{ name, points: history, tone: "accent" }]} />
           <details>
             <summary>Show the numbers</summary>
             <div className="data-table" tabIndex={0} role="region" aria-label={`${name} by month`}>
@@ -53,7 +52,7 @@ export function AirlinePicker() {
 
       {examples.length ? (
         <>
-          <h3>Real {name} flights</h3>
+          <h4>Real {name} flights</h4>
           <p>Picked at random from the swaps where the flight was due out before its new plane was even due in.</p>
           <div className="data-table" tabIndex={0} role="region" aria-label={`Real ${name} flights`}>
             <table>

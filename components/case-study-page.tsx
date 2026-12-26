@@ -49,6 +49,7 @@ export function CaseStudyPage({ project, study }: { project: ProjectSummary; stu
                 {link.label} <span aria-hidden="true">↗</span>
               </a>
             ))}
+            {project.storyUrl ? <Link href={project.storyUrl}>Read the story <span aria-hidden="true">→</span></Link> : null}
           </div>
         </section>
 

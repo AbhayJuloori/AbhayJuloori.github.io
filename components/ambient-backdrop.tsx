@@ -45,6 +45,7 @@ const PIT = 62;
  *   pit wanders slowly by itself.
  * - A small readout reports the stream's mean height as a "loss".
  * - With reduced motion, only the still contours and grain remain.
+ * - Investigations are for reading, so the backdrop is off there.
  */
 export function AmbientBackdrop() {
   const ref = useRef<HTMLDivElement>(null);
@@ -54,8 +55,10 @@ export function AmbientBackdrop() {
   const streamRef = useRef<HTMLCanvasElement>(null);
   const readoutRef = useRef<HTMLDivElement>(null);
   const pathname = usePathname();
+  const off = pathname?.startsWith("/investigations") ?? false;
 
   useEffect(() => {
+    if (off) return;
     const backdrop = ref.current!;
     const contours = contourRef.current!;
     const lens = lensRef.current!;
@@ -437,7 +440,9 @@ export function AmbientBackdrop() {
       window.removeEventListener("scroll", schedule);
       window.removeEventListener("pointermove", onPointer);
     };
-  }, [pathname]);
+  }, [pathname, off]);
+
+  if (off) return null;
 
   return (
     <>

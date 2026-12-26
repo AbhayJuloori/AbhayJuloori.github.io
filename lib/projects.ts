@@ -40,6 +40,7 @@ export const projects = [
     status: "Built 2026",
     repositoryUrl: "https://github.com/AbhayJuloori/graph-aware-fraud-detection",
     demoUrl: "https://abhayjuloori.github.io/graph-aware-fraud-detection/",
+    storyUrl: "/investigations/graph-fraud/",
     preview: "fraud",
     palette: "fraud",
     contribution:
@@ -69,6 +70,7 @@ export const projects = [
     status: "Built 2026",
     repositoryUrl: "https://github.com/AbhayJuloori/retail-demand-intelligence",
     demoUrl: "https://abhayjuloori.github.io/retail-demand-intelligence/",
+    storyUrl: "/investigations/retail-forecast/",
     preview: "retail",
     palette: "retail",
     contribution:
@@ -207,6 +209,7 @@ export const projects = [
     status: "Built 2026",
     repositoryUrl: "https://github.com/AbhayJuloori/stats-reasoning-eval",
     demoUrl: "https://abhayjuloori.github.io/stats-reasoning-eval/",
+    storyUrl: "/investigations/llm-statistics/",
     palette: "evalset",
     contribution:
       "I wrote the prompts with executed reference solutions, planted five flaw types including leakage, peeking and Simpson's paradox, rewrote the LLM judge, validated it against 80 hand grades on held-out flaw families, and added a CI gate that fails when agreement drops.",
